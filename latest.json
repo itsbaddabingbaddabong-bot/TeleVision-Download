@@ -1,8 +1,8 @@
 {
-  "versionCode": 177,
-  "versionName": "1.69",
-  "file": "TeleVision-1.69.apk",
+  "versionCode": 178,
+  "versionName": "1.70",
+  "file": "TeleVision-1.70.apk",
   "notes": [
-    "Hyper Vision series are read from the map that server sends, not only from a list."
+    "Deleting a playlist no longer reloads the others, so Hyper Vision can be removed without the app crashing."
   ]
 }
