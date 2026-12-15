@@ -1,8 +1,8 @@
 {
-  "versionCode": 175,
-  "versionName": "1.67",
-  "file": "TeleVision-1.67.apk",
+  "versionCode": 176,
+  "versionName": "1.68",
+  "file": "TeleVision-1.68.apk",
   "notes": [
-    "Deleting one playlist no longer blanks the others."
+    "Every playlist is added the same way. A missing part fails the add instead of saving a half playlist."
   ]
 }
