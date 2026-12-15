@@ -1,8 +1,8 @@
 {
-  "versionCode": 171,
-  "versionName": "1.63",
-  "file": "TeleVision-1.63.apk",
+  "versionCode": 172,
+  "versionName": "1.64",
+  "file": "TeleVision-1.64.apk",
   "notes": [
-    "Movies and Series posters scroll up and down."
+    "Updating a playlist no longer wipes its category lists."
   ]
 }
