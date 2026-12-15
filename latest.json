@@ -1,8 +1,8 @@
 {
-  "versionCode": 148,
-  "versionName": "1.40",
-  "file": "TeleVision-1.40.apk",
+  "versionCode": 149,
+  "versionName": "1.41",
+  "file": "TeleVision-1.41.apk",
   "notes": [
-    "Portals load one at a time, so more than two can finish."
+    "A playlist is only shown as added after it has loaded."
   ]
 }
