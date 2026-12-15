@@ -1,8 +1,8 @@
 {
-  "versionCode": 163,
-  "versionName": "1.55",
-  "file": "TeleVision-1.55.apk",
+  "versionCode": 164,
+  "versionName": "1.56",
+  "file": "TeleVision-1.56.apk",
   "notes": [
-    "Movies and Series open as posters with the details above, in TeleVision colours."
+    "Playlists in Categories are listed A to Z."
   ]
 }
