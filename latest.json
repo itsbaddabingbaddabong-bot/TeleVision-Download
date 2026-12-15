@@ -1,8 +1,8 @@
 {
-  "versionCode": 145,
-  "versionName": "1.37",
-  "file": "TeleVision-1.37.apk",
+  "versionCode": 146,
+  "versionName": "1.38",
+  "file": "TeleVision-1.38.apk",
   "notes": [
-    "Card reader also reads dark cards like Aurora."
+    "Tap a playlist name to close or open its categories."
   ]
 }
