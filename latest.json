@@ -1,8 +1,8 @@
 {
-  "versionCode": 160,
-  "versionName": "1.52",
-  "file": "TeleVision-1.52.apk",
+  "versionCode": 161,
+  "versionName": "1.53",
+  "file": "TeleVision-1.53.apk",
   "notes": [
-    "Update all runs A to Z. Update playlist refreshes the one you opened and says when it is done."
+    "Hyper Vision series are read from the series file, including when that file is not a plain list."
   ]
 }
