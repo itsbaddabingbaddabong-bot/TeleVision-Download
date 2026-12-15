@@ -1,8 +1,8 @@
 {
-  "versionCode": 156,
-  "versionName": "1.48",
-  "file": "TeleVision-1.48.apk",
+  "versionCode": 157,
+  "versionName": "1.49",
+  "file": "TeleVision-1.49.apk",
   "notes": [
-    "The programme slot shows the programme again, and the top loading bar is gone."
+    "Update all finishes one playlist before starting the next, so the app stays open."
   ]
 }
