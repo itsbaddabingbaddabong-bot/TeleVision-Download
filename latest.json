@@ -1,8 +1,8 @@
 {
-  "versionCode": 147,
-  "versionName": "1.39",
-  "file": "TeleVision-1.39.apk",
+  "versionCode": 148,
+  "versionName": "1.40",
+  "file": "TeleVision-1.40.apk",
   "notes": [
-    "Categories lists every playlist. Tap a name to open or close it."
+    "Portals load one at a time, so more than two can finish."
   ]
 }
