@@ -1,8 +1,8 @@
 {
-  "versionCode": 169,
-  "versionName": "1.61",
-  "file": "TeleVision-1.61.apk",
+  "versionCode": 170,
+  "versionName": "1.62",
+  "file": "TeleVision-1.62.apk",
   "notes": [
-    "Swipe left or right to change category in TV, Movies and Series."
+    "Swipe the categories left or right to move between the menu, categories and the list."
   ]
 }
