@@ -1,8 +1,8 @@
 {
-  "versionCode": 176,
-  "versionName": "1.68",
-  "file": "TeleVision-1.68.apk",
+  "versionCode": 177,
+  "versionName": "1.69",
+  "file": "TeleVision-1.69.apk",
   "notes": [
-    "Every playlist is added the same way. A missing part fails the add instead of saving a half playlist."
+    "Hyper Vision series are read from the map that server sends, not only from a list."
   ]
 }
