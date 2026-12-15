@@ -1,8 +1,8 @@
 {
-  "versionCode": 150,
-  "versionName": "1.42",
-  "file": "TeleVision-1.42.apk",
+  "versionCode": 151,
+  "versionName": "1.43",
+  "file": "TeleVision-1.43.apk",
   "notes": [
-    "Big playlists get longer to load, and a fussy login is no longer refused if the channels are there."
+    "A moved server address is followed instead of showing HTTP 301."
   ]
 }
