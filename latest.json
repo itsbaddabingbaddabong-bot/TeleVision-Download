@@ -1,9 +1,9 @@
 {
-  "versionCode": 137,
-  "versionName": "1.29",
-  "file": "TeleVision-1.29.apk",
+  "versionCode": 138,
+  "versionName": "1.30",
+  "file": "TeleVision-1.30.apk",
   "notes": [
-    "Calm is a new skin. Original, Glass, and Bright are unchanged.",
-    "The app checks this page for updates."
+    "Glass is the new smoked-glass skin.",
+    "The old Glass skin is now called Glow."
   ]
 }
