@@ -1,8 +1,8 @@
 {
-  "versionCode": 149,
-  "versionName": "1.41",
-  "file": "TeleVision-1.41.apk",
+  "versionCode": 150,
+  "versionName": "1.42",
+  "file": "TeleVision-1.42.apk",
   "notes": [
-    "A playlist is only shown as added after it has loaded."
+    "Big playlists get longer to load, and a fussy login is no longer refused if the channels are there."
   ]
 }
