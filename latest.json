@@ -1,8 +1,8 @@
 {
-  "versionCode": 140,
-  "versionName": "1.32",
-  "file": "TeleVision-1.32.apk",
+  "versionCode": 141,
+  "versionName": "1.33",
+  "file": "TeleVision-1.33.apk",
   "notes": [
-    "Glass panels are dark smoked glass with a thin edge. The bright bar is only on the selected item."
+    "Glass on Live TV uses layered smoked panels. Other screens are unchanged."
   ]
 }
