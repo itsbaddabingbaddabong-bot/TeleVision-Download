@@ -1,8 +1,8 @@
 {
-  "versionCode": 164,
-  "versionName": "1.56",
-  "file": "TeleVision-1.56.apk",
+  "versionCode": 165,
+  "versionName": "1.57",
+  "file": "TeleVision-1.57.apk",
   "notes": [
-    "Playlists in Categories are listed A to Z."
+    "Favorites and All channels only sit inside the playlist you open."
   ]
 }
