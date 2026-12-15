@@ -1,8 +1,8 @@
 {
-  "versionCode": 144,
-  "versionName": "1.36",
-  "file": "TeleVision-1.36.apk",
+  "versionCode": 145,
+  "versionName": "1.37",
+  "file": "TeleVision-1.37.apk",
   "notes": [
-    "Tablets use the same layout as the phone."
+    "Card reader also reads dark cards like Aurora."
   ]
 }
