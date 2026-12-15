@@ -1,8 +1,8 @@
 {
-  "versionCode": 157,
-  "versionName": "1.49",
-  "file": "TeleVision-1.49.apk",
+  "versionCode": 158,
+  "versionName": "1.50",
+  "file": "TeleVision-1.50.apk",
   "notes": [
-    "Update all finishes one playlist before starting the next, so the app stays open."
+    "Series lists that were skipped are read again. Counts show as Channels, Movies and Series."
   ]
 }
