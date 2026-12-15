@@ -1,8 +1,8 @@
 {
-  "versionCode": 153,
-  "versionName": "1.45",
-  "file": "TeleVision-1.45.apk",
+  "versionCode": 154,
+  "versionName": "1.46",
+  "file": "TeleVision-1.46.apk",
   "notes": [
-    "Choosing a playlist opens the Xtream Codes screen. The ticks choose TV and VOD."
+    "Xtream Codes is on the left, with the playlist name under it."
   ]
 }
