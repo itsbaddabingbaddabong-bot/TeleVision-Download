@@ -1,8 +1,8 @@
 {
-  "versionCode": 146,
-  "versionName": "1.38",
-  "file": "TeleVision-1.38.apk",
+  "versionCode": 147,
+  "versionName": "1.39",
+  "file": "TeleVision-1.39.apk",
   "notes": [
-    "Tap a playlist name to close or open its categories."
+    "Categories lists every playlist. Tap a name to open or close it."
   ]
 }
