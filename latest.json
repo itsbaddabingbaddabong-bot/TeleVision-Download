@@ -1,8 +1,8 @@
 {
-  "versionCode": 161,
-  "versionName": "1.53",
-  "file": "TeleVision-1.53.apk",
+  "versionCode": 162,
+  "versionName": "1.54",
+  "file": "TeleVision-1.54.apk",
   "notes": [
-    "Hyper Vision series are read from the series file, including when that file is not a plain list."
+    "Movies and Series open without loading every category at once."
   ]
 }
