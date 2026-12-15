@@ -1,8 +1,8 @@
 {
-  "versionCode": 139,
-  "versionName": "1.31",
-  "file": "TeleVision-1.31.apk",
+  "versionCode": 140,
+  "versionName": "1.32",
+  "file": "TeleVision-1.32.apk",
   "notes": [
-    "Glass now uses the smoked panels, cyan edge and bright selection bar."
+    "Glass panels are dark smoked glass with a thin edge. The bright bar is only on the selected item."
   ]
 }
