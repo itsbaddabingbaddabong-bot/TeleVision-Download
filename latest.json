@@ -1,8 +1,8 @@
 {
-  "versionCode": 173,
-  "versionName": "1.65",
-  "file": "TeleVision-1.65.apk",
+  "versionCode": 174,
+  "versionName": "1.66",
+  "file": "TeleVision-1.66.apk",
   "notes": [
-    "Top left logos are back to the 1.25 size."
+    "Vortex keeps its category lists when the playlist is updated."
   ]
 }
