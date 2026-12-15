@@ -1,8 +1,8 @@
 {
-  "versionCode": 172,
-  "versionName": "1.64",
-  "file": "TeleVision-1.64.apk",
+  "versionCode": 173,
+  "versionName": "1.65",
+  "file": "TeleVision-1.65.apk",
   "notes": [
-    "Updating a playlist no longer wipes its category lists."
+    "Top left logos are back to the 1.25 size."
   ]
 }
