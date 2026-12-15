@@ -1,8 +1,8 @@
 {
-  "versionCode": 178,
-  "versionName": "1.70",
-  "file": "TeleVision-1.70.apk",
+  "versionCode": 179,
+  "versionName": "1.71",
+  "file": "TeleVision-1.71.apk",
   "notes": [
-    "Deleting a playlist no longer reloads the others, so Hyper Vision can be removed without the app crashing."
+    "Series is loaded the same way for every playlist, including Hyper Vision."
   ]
 }
