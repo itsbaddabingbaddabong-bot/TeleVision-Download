@@ -1,8 +1,8 @@
 {
-  "versionCode": 174,
-  "versionName": "1.66",
-  "file": "TeleVision-1.66.apk",
+  "versionCode": 175,
+  "versionName": "1.67",
+  "file": "TeleVision-1.67.apk",
   "notes": [
-    "Vortex keeps its category lists when the playlist is updated."
+    "Deleting one playlist no longer blanks the others."
   ]
 }
