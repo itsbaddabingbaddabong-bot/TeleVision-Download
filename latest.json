@@ -1,8 +1,8 @@
 {
-  "versionCode": 141,
-  "versionName": "1.33",
-  "file": "TeleVision-1.33.apk",
+  "versionCode": 142,
+  "versionName": "1.34",
+  "file": "TeleVision-1.34.apk",
   "notes": [
-    "Glass on Live TV uses layered smoked panels. Other screens are unchanged."
+    "Glass reflection is one soft fade. Stripes and corner dots are gone."
   ]
 }
