@@ -1,8 +1,8 @@
 {
-  "versionCode": 143,
-  "versionName": "1.35",
-  "file": "TeleVision-1.35.apk",
+  "versionCode": 144,
+  "versionName": "1.36",
+  "file": "TeleVision-1.36.apk",
   "notes": [
-    "The Glass skin is now called Smooth."
+    "Tablets use the same layout as the phone."
   ]
 }
