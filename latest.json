@@ -1,8 +1,8 @@
 {
-  "versionCode": 151,
-  "versionName": "1.43",
-  "file": "TeleVision-1.43.apk",
+  "versionCode": 152,
+  "versionName": "1.44",
+  "file": "TeleVision-1.44.apk",
   "notes": [
-    "A moved server address is followed instead of showing HTTP 301."
+    "Adding a playlist stays on the playlist screen and says whether it worked. Closed playlists stay closed."
   ]
 }
