@@ -1,8 +1,8 @@
 {
-  "versionCode": 167,
-  "versionName": "1.59",
-  "file": "TeleVision-1.59.apk",
+  "versionCode": 168,
+  "versionName": "1.60",
+  "file": "TeleVision-1.60.apk",
   "notes": [
-    "The corner logos no longer sit on black boxes."
+    "Swipe through categories in TV, Movies and Series."
   ]
 }
