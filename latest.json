@@ -1,8 +1,8 @@
 {
-  "versionCode": 166,
-  "versionName": "1.58",
-  "file": "TeleVision-1.58.apk",
+  "versionCode": 167,
+  "versionName": "1.59",
+  "file": "TeleVision-1.59.apk",
   "notes": [
-    "One update line. The corner logos are sharp again and the TV mark is larger."
+    "The corner logos no longer sit on black boxes."
   ]
 }
