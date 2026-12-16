@@ -1,8 +1,8 @@
 {
-  "versionCode": 184,
-  "versionName": "1.76",
-  "file": "TeleVision-1.76.apk",
+  "versionCode": 185,
+  "versionName": "1.77",
+  "file": "TeleVision-1.77.apk",
   "notes": [
-    "The playlist and category name sits under the small TV picture."
+    "After Next, a card or Add playlist shows Processing, then Playlist is processed with the real counts, or Error if it fails."
   ]
 }
