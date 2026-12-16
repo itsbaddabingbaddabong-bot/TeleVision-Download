@@ -1,8 +1,8 @@
 {
-  "versionCode": 215,
-  "versionName": "1.107",
-  "file": "TeleVision-1.107.apk",
+  "versionCode": 216,
+  "versionName": "1.108",
+  "file": "TeleVision-1.108.apk",
   "notes": [
-    "On TV, a long press leaves full screen. Movies and series still show Exit. One press still opens the controls."
+    "Opening Movies or Series stops the TV channel."
   ]
 }
