@@ -1,8 +1,8 @@
 {
-  "versionCode": 192,
-  "versionName": "1.84",
-  "file": "TeleVision-1.84.apk",
+  "versionCode": 193,
+  "versionName": "1.85",
+  "file": "TeleVision-1.85.apk",
   "notes": [
-    "Add playlist is plain text, the same as the other rows. The white box is gone."
+    "On a phone or tablet, the first tap on a movie or series fills the top bar. Tap the same one again to play it."
   ]
 }
