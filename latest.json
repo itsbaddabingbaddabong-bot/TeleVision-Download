@@ -1,8 +1,8 @@
 {
-  "versionCode": 202,
-  "versionName": "1.94",
-  "file": "TeleVision-1.94.apk",
+  "versionCode": 203,
+  "versionName": "1.95",
+  "file": "TeleVision-1.95.apk",
   "notes": [
-    "Movies and series open straight to full screen. On a phone, hold the picture to show Exit."
+    "The title page shows the picture, then the writing, then the buttons. Download asks for this device or the NAS."
   ]
 }
