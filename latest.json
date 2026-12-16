@@ -1,8 +1,8 @@
 {
-  "versionCode": 181,
-  "versionName": "1.73",
-  "file": "TeleVision-1.73.apk",
+  "versionCode": 182,
+  "versionName": "1.74",
+  "file": "TeleVision-1.74.apk",
   "notes": [
-    "Hyper Vision series categories use a name field the loader was ignoring, so those lists were never requested."
+    "A scanned card opens the Xtream page with the details filled in. The keyboard stays closed on a phone or tablet. On a box, Include TV channels is highlighted."
   ]
 }
