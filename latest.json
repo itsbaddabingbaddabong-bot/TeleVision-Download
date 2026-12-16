@@ -1,8 +1,8 @@
 {
-  "versionCode": 185,
-  "versionName": "1.77",
-  "file": "TeleVision-1.77.apk",
+  "versionCode": 186,
+  "versionName": "1.78",
+  "file": "TeleVision-1.78.apk",
   "notes": [
-    "After Next, a card or Add playlist shows Processing, then Playlist is processed with the real counts, or Error if it fails."
+    "A playlist is no longer rejected when its login reply is not the small user info object. This applies to every playlist, including Hyper Vision."
   ]
 }
