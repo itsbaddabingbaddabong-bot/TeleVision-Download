@@ -1,8 +1,8 @@
 {
-  "versionCode": 208,
-  "versionName": "1.100",
-  "file": "TeleVision-1.100.apk",
+  "versionCode": 209,
+  "versionName": "1.101",
+  "file": "TeleVision-1.101.apk",
   "notes": [
-    "My list no longer swipes sideways. Back is at the top right and returns to the screen you came from."
+    "Settings pages are the same narrower width, tight to the writing."
   ]
 }
