@@ -1,8 +1,8 @@
 {
-  "versionCode": 188,
-  "versionName": "1.80",
-  "file": "TeleVision-1.80.apk",
+  "versionCode": 189,
+  "versionName": "1.81",
+  "file": "TeleVision-1.81.apk",
   "notes": [
-    "Done turns grey while the playlist is being added, so you can see it was pressed."
+    "Series is read with the same list reader as movies. Update the playlist after installing. The old saved list still has no series."
   ]
 }
