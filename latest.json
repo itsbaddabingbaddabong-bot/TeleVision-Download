@@ -1,8 +1,8 @@
 {
-  "versionCode": 203,
-  "versionName": "1.95",
-  "file": "TeleVision-1.95.apk",
+  "versionCode": 204,
+  "versionName": "1.96",
+  "file": "TeleVision-1.96.apk",
   "notes": [
-    "The title page shows the picture, then the writing, then the buttons. Download asks for this device or the NAS."
+    "The title page fits on one screen. The picture, writing and buttons are all visible without scrolling."
   ]
 }
