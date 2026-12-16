@@ -1,8 +1,8 @@
 {
-  "versionCode": 183,
-  "versionName": "1.75",
-  "file": "TeleVision-1.75.apk",
+  "versionCode": 184,
+  "versionName": "1.76",
+  "file": "TeleVision-1.76.apk",
   "notes": [
-    "Playlists start closed, on the top one. Last channel or last category still opens where you left off. Only one playlist can be open."
+    "The playlist and category name sits under the small TV picture."
   ]
 }
