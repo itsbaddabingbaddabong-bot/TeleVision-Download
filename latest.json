@@ -1,8 +1,9 @@
 {
-  "versionCode": 210,
-  "versionName": "1.102",
-  "file": "TeleVision-1.102.apk",
+  "versionCode": 211,
+  "versionName": "1.103",
+  "file": "TeleVision-1.103.apk",
   "notes": [
-    "Playlist counts stay on one line. Series is no longer dropped underneath."
+    "One picture only. The second small screen is gone.",
+    "Settings shows Update available when a newer version is ready."
   ]
 }
