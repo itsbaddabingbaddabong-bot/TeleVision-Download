@@ -1,8 +1,8 @@
 {
-  "versionCode": 194,
-  "versionName": "1.86",
-  "file": "TeleVision-1.86.apk",
+  "versionCode": 195,
+  "versionName": "1.87",
+  "file": "TeleVision-1.87.apk",
   "notes": [
-    "Coming back to TV keeps the category you were on. The channel stays selected."
+    "Every Settings tab opens at the same size, on the same background as the app."
   ]
 }
