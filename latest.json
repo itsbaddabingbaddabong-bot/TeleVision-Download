@@ -1,8 +1,8 @@
 {
-  "versionCode": 214,
-  "versionName": "1.106",
-  "file": "TeleVision-1.106.apk",
+  "versionCode": 215,
+  "versionName": "1.107",
+  "file": "TeleVision-1.107.apk",
   "notes": [
-    "The black box beside the small picture is gone. The picture sits in that space."
+    "On TV, a long press leaves full screen. Movies and series still show Exit. One press still opens the controls."
   ]
 }
