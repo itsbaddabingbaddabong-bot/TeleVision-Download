@@ -1,8 +1,8 @@
 {
-  "versionCode": 222,
-  "versionName": "1.114",
-  "file": "TeleVision-1.114.apk",
+  "versionCode": 223,
+  "versionName": "1.115",
+  "file": "TeleVision-1.115.apk",
   "notes": [
-    "Movie and series posters are smaller."
+    "The top History is what you have played. A playlist category called History is separate, and a film is added as soon as it plays."
   ]
 }
