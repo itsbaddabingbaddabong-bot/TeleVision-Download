@@ -1,8 +1,8 @@
 {
-  "versionCode": 200,
-  "versionName": "1.92",
-  "file": "TeleVision-1.92.apk",
+  "versionCode": 201,
+  "versionName": "1.93",
+  "file": "TeleVision-1.93.apk",
   "notes": [
-    "The movie and series page shows the picture behind the details."
+    "Pressing the film while it is playing opens the player controls. It no longer closes."
   ]
 }
