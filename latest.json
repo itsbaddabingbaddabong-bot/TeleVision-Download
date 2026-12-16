@@ -1,8 +1,8 @@
 {
-  "versionCode": 197,
-  "versionName": "1.89",
-  "file": "TeleVision-1.89.apk",
+  "versionCode": 198,
+  "versionName": "1.90",
+  "file": "TeleVision-1.90.apk",
   "notes": [
-    "Movies and series show the action bar under the details: Play, Open in external player, Trailer, Add to My list."
+    "Opening a movie or series opens its own page. The details are at the top. Play, Open in external player, Trailer and Add to My list are at the bottom."
   ]
 }
