@@ -1,8 +1,8 @@
 {
-  "versionCode": 190,
-  "versionName": "1.82",
-  "file": "TeleVision-1.82.apk",
+  "versionCode": 191,
+  "versionName": "1.83",
+  "file": "TeleVision-1.83.apk",
   "notes": [
-    "The wordmark is the wide logo. The TV mark is square so it fills the narrow rail."
+    "The black left inside both logos is removed. The same files are used on the empty Playlists and Settings screen."
   ]
 }
