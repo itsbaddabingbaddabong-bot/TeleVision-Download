@@ -1,8 +1,8 @@
 {
-  "versionCode": 195,
-  "versionName": "1.87",
-  "file": "TeleVision-1.87.apk",
+  "versionCode": 196,
+  "versionName": "1.88",
+  "file": "TeleVision-1.88.apk",
   "notes": [
-    "Every Settings tab opens at the same size, on the same background as the app."
+    "Choosing a movie or series opens the details and a bar: Play, Open in external player, Trailer, Add to My list. My list has TV, Movies and Series tabs."
   ]
 }
