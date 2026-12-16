@@ -1,8 +1,8 @@
 {
-  "versionCode": 219,
-  "versionName": "1.111",
-  "file": "TeleVision-1.111.apk",
+  "versionCode": 220,
+  "versionName": "1.112",
+  "file": "TeleVision-1.112.apk",
   "notes": [
-    "Movies and Series have History and My list at the top. History has search and a bin."
+    "Movies and Series show a large picture with the title, cast and plot on it, and the posters in a row."
   ]
 }
