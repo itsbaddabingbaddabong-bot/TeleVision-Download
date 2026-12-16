@@ -1,8 +1,8 @@
 {
-  "versionCode": 223,
-  "versionName": "1.115",
-  "file": "TeleVision-1.115.apk",
+  "versionCode": 224,
+  "versionName": "1.116",
+  "file": "TeleVision-1.116.apk",
   "notes": [
-    "The top History is what you have played. A playlist category called History is separate, and a film is added as soon as it plays."
+    "The bin asks Clear history? with Cancel and Clear. Poster numbers are gone. Swipe to change page stays above the posters."
   ]
 }
