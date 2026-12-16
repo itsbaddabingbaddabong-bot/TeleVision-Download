@@ -1,8 +1,8 @@
 {
-  "versionCode": 182,
-  "versionName": "1.74",
-  "file": "TeleVision-1.74.apk",
+  "versionCode": 183,
+  "versionName": "1.75",
+  "file": "TeleVision-1.75.apk",
   "notes": [
-    "A scanned card opens the Xtream page with the details filled in. The keyboard stays closed on a phone or tablet. On a box, Include TV channels is highlighted."
+    "Playlists start closed, on the top one. Last channel or last category still opens where you left off. Only one playlist can be open."
   ]
 }
