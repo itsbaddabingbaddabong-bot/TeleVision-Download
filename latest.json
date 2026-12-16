@@ -1,8 +1,8 @@
 {
-  "versionCode": 216,
-  "versionName": "1.108",
-  "file": "TeleVision-1.108.apk",
+  "versionCode": 217,
+  "versionName": "1.109",
+  "file": "TeleVision-1.109.apk",
   "notes": [
-    "Opening Movies or Series stops the TV channel."
+    "The small TV picture is the 16:9 size it should be."
   ]
 }
