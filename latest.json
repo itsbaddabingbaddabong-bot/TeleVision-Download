@@ -1,8 +1,8 @@
 {
-  "versionCode": 191,
-  "versionName": "1.83",
-  "file": "TeleVision-1.83.apk",
+  "versionCode": 192,
+  "versionName": "1.84",
+  "file": "TeleVision-1.84.apk",
   "notes": [
-    "The black left inside both logos is removed. The same files are used on the empty Playlists and Settings screen."
+    "Add playlist is plain text, the same as the other rows. The white box is gone."
   ]
 }
