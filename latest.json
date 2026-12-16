@@ -1,8 +1,8 @@
 {
-  "versionCode": 186,
-  "versionName": "1.78",
-  "file": "TeleVision-1.78.apk",
+  "versionCode": 187,
+  "versionName": "1.79",
+  "file": "TeleVision-1.79.apk",
   "notes": [
-    "A playlist is no longer rejected when its login reply is not the small user info object. This applies to every playlist, including Hyper Vision."
+    "Done on the processed page finishes adding the playlist, then closes. Playlists no longer shows adding playlist afterwards."
   ]
 }
