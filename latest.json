@@ -1,8 +1,8 @@
 {
-  "versionCode": 204,
-  "versionName": "1.96",
-  "file": "TeleVision-1.96.apk",
+  "versionCode": 205,
+  "versionName": "1.97",
+  "file": "TeleVision-1.97.apk",
   "notes": [
-    "The title page fits on one screen. The picture, writing and buttons are all visible without scrolling."
+    "Search on a phone or tablet uses the on-screen box keyboard instead of the system keyboard."
   ]
 }
