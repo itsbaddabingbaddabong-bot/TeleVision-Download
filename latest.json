@@ -1,8 +1,8 @@
 {
-  "versionCode": 189,
-  "versionName": "1.81",
-  "file": "TeleVision-1.81.apk",
+  "versionCode": 190,
+  "versionName": "1.82",
+  "file": "TeleVision-1.82.apk",
   "notes": [
-    "Series is read with the same list reader as movies. Update the playlist after installing. The old saved list still has no series."
+    "The wordmark is the wide logo. The TV mark is square so it fills the narrow rail."
   ]
 }
