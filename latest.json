@@ -1,8 +1,8 @@
 {
-  "versionCode": 206,
-  "versionName": "1.98",
-  "file": "TeleVision-1.98.apk",
+  "versionCode": 207,
+  "versionName": "1.99",
+  "file": "TeleVision-1.99.apk",
   "notes": [
-    "My list shows TV, Movies, Series and Downloads. There is no Back button. Swipe left or right to change tab."
+    "Downloads has From device and From NAS drive. Tap a film to play that copy."
   ]
 }
