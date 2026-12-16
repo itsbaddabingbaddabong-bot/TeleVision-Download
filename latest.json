@@ -1,8 +1,8 @@
 {
-  "versionCode": 220,
-  "versionName": "1.112",
-  "file": "TeleVision-1.112.apk",
+  "versionCode": 221,
+  "versionName": "1.113",
+  "file": "TeleVision-1.113.apk",
   "notes": [
-    "Movies and Series show a large picture with the title, cast and plot on it, and the posters in a row."
+    "Movies and Series posters move up and down again."
   ]
 }
