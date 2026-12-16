@@ -1,8 +1,8 @@
 {
-  "versionCode": 209,
-  "versionName": "1.101",
-  "file": "TeleVision-1.101.apk",
+  "versionCode": 210,
+  "versionName": "1.102",
+  "file": "TeleVision-1.102.apk",
   "notes": [
-    "Settings pages are the same narrower width, tight to the writing."
+    "Playlist counts stay on one line. Series is no longer dropped underneath."
   ]
 }
