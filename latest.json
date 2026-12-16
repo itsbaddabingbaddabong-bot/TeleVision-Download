@@ -1,8 +1,8 @@
 {
-  "versionCode": 179,
-  "versionName": "1.71",
-  "file": "TeleVision-1.71.apk",
+  "versionCode": 180,
+  "versionName": "1.72",
+  "file": "TeleVision-1.72.apk",
   "notes": [
-    "Series is loaded the same way for every playlist, including Hyper Vision."
+    "If a playlist returns no series in one list, the series are loaded from its categories."
   ]
 }
