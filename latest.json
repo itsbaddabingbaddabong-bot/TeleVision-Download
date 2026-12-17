@@ -1,8 +1,8 @@
 {
-  "versionCode": 232,
-  "versionName": "1.124",
-  "file": "TeleVision-1.124.apk",
+  "versionCode": 233,
+  "versionName": "1.125",
+  "file": "TeleVision-1.125.apk",
   "notes": [
-    "Settings, Playback has the new playback options. They start off. Update all is unchanged."
+    "Playback buffer is Small, Medium, Large and Very large. Auto frame rate and Skip steps open their own pages. Update all is unchanged."
   ]
 }
