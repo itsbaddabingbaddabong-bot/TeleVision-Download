@@ -1,8 +1,8 @@
 {
-  "versionCode": 257,
-  "versionName": "1.149",
-  "file": "TeleVision-1.149.apk",
+  "versionCode": 258,
+  "versionName": "1.150",
+  "file": "TeleVision-1.150.apk",
   "notes": [
-    "Logos colour chart: Blue, Yellow, Orange, Red, Pink, Purple, Green."
+    "The open playlist name stays at the top of Categories, with the category under it."
   ]
 }
