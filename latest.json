@@ -1,8 +1,8 @@
 {
-  "versionCode": 226,
-  "versionName": "1.118",
-  "file": "TeleVision-1.118.apk",
+  "versionCode": 227,
+  "versionName": "1.119",
+  "file": "TeleVision-1.119.apk",
   "notes": [
-    "Update all no longer fails a whole playlist when one part times out. The last good copy of that part is kept."
+    "Update all frees memory before each playlist, so Scorpion and Vortex are not failed for running out of memory."
   ]
 }
