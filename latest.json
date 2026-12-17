@@ -1,8 +1,8 @@
 {
-  "versionCode": 261,
-  "versionName": "1.153",
-  "file": "TeleVision-1.153.apk",
+  "versionCode": 262,
+  "versionName": "1.154",
+  "file": "TeleVision-1.154.apk",
   "notes": [
-    "All movies and All series use the same full panel as a single category."
+    "All movies and All series posters are the same size as the other categories."
   ]
 }
