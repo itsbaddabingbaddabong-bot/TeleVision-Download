@@ -1,8 +1,8 @@
 {
-  "versionCode": 258,
-  "versionName": "1.150",
-  "file": "TeleVision-1.150.apk",
+  "versionCode": 259,
+  "versionName": "1.151",
+  "file": "TeleVision-1.151.apk",
   "notes": [
-    "The open playlist name stays at the top of Categories, with the category under it."
+    "All movies and All series show categories down the page, posters across each row."
   ]
 }
