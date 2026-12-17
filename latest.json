@@ -1,8 +1,8 @@
 {
-  "versionCode": 241,
-  "versionName": "1.133",
-  "file": "TeleVision-1.133.apk",
+  "versionCode": 242,
+  "versionName": "1.134",
+  "file": "TeleVision-1.134.apk",
   "notes": [
-    "Search uses your RelayBoard keyboard."
+    "Pressing Update opens the install screen."
   ]
 }
