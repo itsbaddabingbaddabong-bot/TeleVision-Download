@@ -1,8 +1,8 @@
 {
-  "versionCode": 238,
-  "versionName": "1.130",
-  "file": "TeleVision-1.130.apk",
+  "versionCode": 239,
+  "versionName": "1.131",
+  "file": "TeleVision-1.131.apk",
   "notes": [
-    "Search on a phone uses the app keyboard. The page stays where it is."
+    "Search movies and series open as a sideways poster row."
   ]
 }
