@@ -1,8 +1,8 @@
 {
-  "versionCode": 240,
-  "versionName": "1.132",
-  "file": "TeleVision-1.132.apk",
+  "versionCode": 241,
+  "versionName": "1.133",
+  "file": "TeleVision-1.133.apk",
   "notes": [
-    "Search results open on the first playlist."
+    "Search uses your RelayBoard keyboard."
   ]
 }
