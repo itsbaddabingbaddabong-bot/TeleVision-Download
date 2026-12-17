@@ -1,8 +1,8 @@
 {
-  "versionCode": 234,
-  "versionName": "1.126",
-  "file": "TeleVision-1.126.apk",
+  "versionCode": 235,
+  "versionName": "1.127",
+  "file": "TeleVision-1.127.apk",
   "notes": [
-    "Search opens its own page. The next page lists Movies, Series and TV channels for every playlist."
+    "Search uses the keyboard already set up on the device."
   ]
 }
