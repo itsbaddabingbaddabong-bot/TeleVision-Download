@@ -1,8 +1,8 @@
 {
-  "versionCode": 243,
-  "versionName": "1.135",
-  "file": "TeleVision-1.135.apk",
+  "versionCode": 244,
+  "versionName": "1.136",
+  "file": "TeleVision-1.136.apk",
   "notes": [
-    "The keyboard is small and sits in the middle at the bottom."
+    "RelayBoard keyboards are removed from the app."
   ]
 }
