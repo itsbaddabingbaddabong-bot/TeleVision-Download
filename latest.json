@@ -1,8 +1,8 @@
 {
-  "versionCode": 265,
-  "versionName": "1.157",
-  "file": "TeleVision-1.157.apk",
+  "versionCode": 266,
+  "versionName": "1.158",
+  "file": "TeleVision-1.158.apk",
   "notes": [
-    "Search puts an exact title first, then titles that start with the word, then the rest."
+    "Back on the search screen closes the keyboard first."
   ]
 }
