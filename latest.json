@@ -1,8 +1,8 @@
 {
-  "versionCode": 224,
-  "versionName": "1.116",
-  "file": "TeleVision-1.116.apk",
+  "versionCode": 225,
+  "versionName": "1.117",
+  "file": "TeleVision-1.117.apk",
   "notes": [
-    "The bin asks Clear history? with Cancel and Clear. Poster numbers are gone. Swipe to change page stays above the posters."
+    "Update all playlists goes A to Z, one at a time, and says Playlists updated when it finishes."
   ]
 }
