@@ -1,8 +1,8 @@
 {
-  "versionCode": 247,
-  "versionName": "1.139",
-  "file": "TeleVision-1.139.apk",
+  "versionCode": 249,
+  "versionName": "1.141",
+  "file": "TeleVision-1.141.apk",
   "notes": [
-    "Moving between the menu, playlists and channels works again."
+    "While settings is open, the rest of the screen does nothing."
   ]
 }
