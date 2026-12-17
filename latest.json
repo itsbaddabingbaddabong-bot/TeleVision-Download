@@ -1,8 +1,8 @@
 {
-  "versionCode": 233,
-  "versionName": "1.125",
-  "file": "TeleVision-1.125.apk",
+  "versionCode": 234,
+  "versionName": "1.126",
+  "file": "TeleVision-1.126.apk",
   "notes": [
-    "Playback buffer is Small, Medium, Large and Very large. Auto frame rate and Skip steps open their own pages. Update all is unchanged."
+    "Search opens its own page. The next page lists Movies, Series and TV channels for every playlist."
   ]
 }
