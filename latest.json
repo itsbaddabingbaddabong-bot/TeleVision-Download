@@ -1,9 +1,8 @@
 {
-  "versionCode": 251,
-  "versionName": "1.143",
-  "file": "TeleVision-1.143.apk",
+  "versionCode": 252,
+  "versionName": "1.144",
+  "file": "TeleVision-1.144.apk",
   "notes": [
-    "The small left menu does nothing until it is opened full size.",
-    "The account name field says device."
+    "Television, Cloud and Nas follow the UI you picked."
   ]
 }
