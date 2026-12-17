@@ -1,8 +1,8 @@
 {
-  "versionCode": 253,
-  "versionName": "1.145",
-  "file": "TeleVision-1.145.apk",
+  "versionCode": 254,
+  "versionName": "1.146",
+  "file": "TeleVision-1.146.apk",
   "notes": [
-    "Account pages, buttons and fields follow whichever UI is selected."
+    "Buttons, fields and pages follow the UI you picked."
   ]
 }
