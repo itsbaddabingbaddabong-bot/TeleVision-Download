@@ -1,8 +1,9 @@
 {
-  "versionCode": 249,
-  "versionName": "1.141",
-  "file": "TeleVision-1.141.apk",
+  "versionCode": 250,
+  "versionName": "1.142",
+  "file": "TeleVision-1.142.apk",
   "notes": [
-    "While settings is open, the rest of the screen does nothing."
+    "The menu stays open when you pick something in it.",
+    "Settings uses the same highlight as the rest of the menu, and the old one clears."
   ]
 }
