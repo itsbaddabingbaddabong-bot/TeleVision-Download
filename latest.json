@@ -1,8 +1,8 @@
 {
-  "versionCode": 242,
-  "versionName": "1.134",
-  "file": "TeleVision-1.134.apk",
+  "versionCode": 243,
+  "versionName": "1.135",
+  "file": "TeleVision-1.135.apk",
   "notes": [
-    "Pressing Update opens the install screen."
+    "The keyboard is small and sits in the middle at the bottom."
   ]
 }
