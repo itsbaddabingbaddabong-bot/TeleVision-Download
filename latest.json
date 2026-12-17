@@ -1,8 +1,8 @@
 {
-  "versionCode": 263,
-  "versionName": "1.155",
-  "file": "TeleVision-1.155.apk",
+  "versionCode": 264,
+  "versionName": "1.156",
+  "file": "TeleVision-1.156.apk",
   "notes": [
-    "All movies and All series use the open playlist's own categories. Poster size matches on every playlist."
+    "Opening a series shows the seasons and episodes. Play S1 E1 plays that episode. One tap on an episode plays it. Download stays."
   ]
 }
