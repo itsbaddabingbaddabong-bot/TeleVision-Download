@@ -1,8 +1,8 @@
 {
-  "versionCode": 256,
-  "versionName": "1.148",
-  "file": "TeleVision-1.148.apk",
+  "versionCode": 257,
+  "versionName": "1.149",
+  "file": "TeleVision-1.149.apk",
   "notes": [
-    "Appearance opens UI, then Skins and Logos."
+    "Logos colour chart: Blue, Yellow, Orange, Red, Pink, Purple, Green."
   ]
 }
