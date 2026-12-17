@@ -1,8 +1,8 @@
 {
-  "versionCode": 262,
-  "versionName": "1.154",
-  "file": "TeleVision-1.154.apk",
+  "versionCode": 263,
+  "versionName": "1.155",
+  "file": "TeleVision-1.155.apk",
   "notes": [
-    "All movies and All series posters are the same size as the other categories."
+    "All movies and All series use the open playlist's own categories. Poster size matches on every playlist."
   ]
 }
