@@ -1,8 +1,8 @@
 {
-  "versionCode": 267,
-  "versionName": "1.159",
-  "file": "TeleVision-1.159.apk",
+  "versionCode": 268,
+  "versionName": "1.160",
+  "file": "TeleVision-1.160.apk",
   "notes": [
-    "A playlist page now has enable, rename, EPG, catch-up, Xtream parameters, and update options."
+    "Live TV opens a play bar, then channel boxes, then the tool row. It closes after 5 seconds."
   ]
 }
