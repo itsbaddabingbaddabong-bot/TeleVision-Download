@@ -1,8 +1,10 @@
 {
-  "versionCode": 244,
-  "versionName": "1.136",
-  "file": "TeleVision-1.136.apk",
+  "versionCode": 245,
+  "versionName": "1.137",
+  "file": "TeleVision-1.137.apk",
   "notes": [
-    "RelayBoard keyboards are removed from the app."
+    "The service list shows straight away.",
+    "The cursor starts on the username.",
+    "Playlist names sit under a Playlists header."
   ]
 }
