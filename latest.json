@@ -1,8 +1,8 @@
 {
-  "versionCode": 259,
-  "versionName": "1.151",
-  "file": "TeleVision-1.151.apk",
+  "versionCode": 260,
+  "versionName": "1.152",
+  "file": "TeleVision-1.152.apk",
   "notes": [
-    "All movies and All series show categories down the page, posters across each row."
+    "All movies and All series keep the title panel. Swipe the top to change columns. Posters move left and right. First tap selects, second opens."
   ]
 }
