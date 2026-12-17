@@ -1,9 +1,8 @@
 {
-  "versionCode": 246,
-  "versionName": "1.138",
-  "file": "TeleVision-1.138.apk",
+  "versionCode": 247,
+  "versionName": "1.139",
+  "file": "TeleVision-1.139.apk",
   "notes": [
-    "The service list says Playlist names.",
-    "The selected name uses the same highlight as the rest of the app."
+    "Moving between the menu, playlists and channels works again."
   ]
 }
