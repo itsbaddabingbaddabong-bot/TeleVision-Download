@@ -1,8 +1,8 @@
 {
-  "versionCode": 228,
-  "versionName": "1.120",
-  "file": "TeleVision-1.120.apk",
+  "versionCode": 229,
+  "versionName": "1.121",
+  "file": "TeleVision-1.121.apk",
   "notes": [
-    "The box is allowed more memory, and Update all only keeps one playlist in memory at a time."
+    "Settings, About shows Update available as soon as a newer version is found."
   ]
 }
