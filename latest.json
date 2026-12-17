@@ -1,8 +1,8 @@
 {
-  "versionCode": 266,
-  "versionName": "1.158",
-  "file": "TeleVision-1.158.apk",
+  "versionCode": 267,
+  "versionName": "1.159",
+  "file": "TeleVision-1.159.apk",
   "notes": [
-    "Back on the search screen closes the keyboard first."
+    "A playlist page now has enable, rename, EPG, catch-up, Xtream parameters, and update options."
   ]
 }
