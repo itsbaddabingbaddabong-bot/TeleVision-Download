@@ -1,8 +1,8 @@
 {
-  "versionCode": 264,
-  "versionName": "1.156",
-  "file": "TeleVision-1.156.apk",
+  "versionCode": 265,
+  "versionName": "1.157",
+  "file": "TeleVision-1.157.apk",
   "notes": [
-    "Opening a series shows the seasons and episodes. Play S1 E1 plays that episode. One tap on an episode plays it. Download stays."
+    "Search puts an exact title first, then titles that start with the word, then the rest."
   ]
 }
