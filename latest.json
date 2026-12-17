@@ -1,8 +1,8 @@
 {
-  "versionCode": 230,
-  "versionName": "1.122",
-  "file": "TeleVision-1.122.apk",
+  "versionCode": 231,
+  "versionName": "1.123",
+  "file": "TeleVision-1.123.apk",
   "notes": [
-    "Update all keeps the lists you have and replaces a playlist only after the new one has loaded."
+    "Movie pictures and info stay inside the curved border. Update all is unchanged."
   ]
 }
