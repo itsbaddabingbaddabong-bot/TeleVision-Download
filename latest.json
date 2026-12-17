@@ -1,10 +1,9 @@
 {
-  "versionCode": 245,
-  "versionName": "1.137",
-  "file": "TeleVision-1.137.apk",
+  "versionCode": 246,
+  "versionName": "1.138",
+  "file": "TeleVision-1.138.apk",
   "notes": [
-    "The service list shows straight away.",
-    "The cursor starts on the username.",
-    "Playlist names sit under a Playlists header."
+    "The service list says Playlist names.",
+    "The selected name uses the same highlight as the rest of the app."
   ]
 }
