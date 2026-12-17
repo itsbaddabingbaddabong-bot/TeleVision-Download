@@ -1,8 +1,8 @@
 {
-  "versionCode": 225,
-  "versionName": "1.117",
-  "file": "TeleVision-1.117.apk",
+  "versionCode": 226,
+  "versionName": "1.118",
+  "file": "TeleVision-1.118.apk",
   "notes": [
-    "Update all playlists goes A to Z, one at a time, and says Playlists updated when it finishes."
+    "Update all no longer fails a whole playlist when one part times out. The last good copy of that part is kept."
   ]
 }
