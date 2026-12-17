@@ -1,8 +1,8 @@
 {
-  "versionCode": 229,
-  "versionName": "1.121",
-  "file": "TeleVision-1.121.apk",
+  "versionCode": 230,
+  "versionName": "1.122",
+  "file": "TeleVision-1.122.apk",
   "notes": [
-    "Settings, About shows Update available as soon as a newer version is found."
+    "Update all keeps the lists you have and replaces a playlist only after the new one has loaded."
   ]
 }
