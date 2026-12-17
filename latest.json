@@ -1,8 +1,8 @@
 {
-  "versionCode": 227,
-  "versionName": "1.119",
-  "file": "TeleVision-1.119.apk",
+  "versionCode": 228,
+  "versionName": "1.120",
+  "file": "TeleVision-1.120.apk",
   "notes": [
-    "Update all frees memory before each playlist, so Scorpion and Vortex are not failed for running out of memory."
+    "The box is allowed more memory, and Update all only keeps one playlist in memory at a time."
   ]
 }
