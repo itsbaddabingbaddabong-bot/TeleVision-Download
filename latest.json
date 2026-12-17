@@ -1,8 +1,8 @@
 {
-  "versionCode": 269,
-  "versionName": "1.161",
-  "file": "TeleVision-1.161.apk",
+  "versionCode": 270,
+  "versionName": "1.162",
+  "file": "TeleVision-1.162.apk",
   "notes": [
-    "Live TV on the phone uses the play bar. Swipe up and down moves between the bar, the channels and the tools. It no longer changes the volume."
+    "A tap on live TV opens the play bar. Swipe up and down moves the bar. It does not change the volume."
   ]
 }
