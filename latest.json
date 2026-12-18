@@ -1,8 +1,8 @@
 {
-  "versionCode": 305,
-  "versionName": "1.197",
-  "file": "TeleVision-1.197.apk",
+  "versionCode": 306,
+  "versionName": "1.198",
+  "file": "TeleVision-1.198.apk",
   "notes": [
-    "The settings highlight sits inside the panel instead of running into the border."
+    "Search results stay in Movies, Series, then TV channels. Back from results does not open the keyboard."
   ]
 }
