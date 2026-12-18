@@ -1,8 +1,8 @@
 {
-  "versionCode": 320,
-  "versionName": "1.212",
-  "file": "TeleVision-1.212.apk",
+  "versionCode": 321,
+  "versionName": "1.213",
+  "file": "TeleVision-1.213.apk",
   "notes": [
-    "The slim menu ignores the remote until the menu is open."
+    "The small menu cannot be moved through. Open it first, then Up and Down work."
   ]
 }
