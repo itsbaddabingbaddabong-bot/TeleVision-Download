@@ -1,8 +1,8 @@
 {
-  "versionCode": 298,
-  "versionName": "1.190",
-  "file": "TeleVision-1.190.apk",
+  "versionCode": 299,
+  "versionName": "1.191",
+  "file": "TeleVision-1.191.apk",
   "notes": [
-    "The processed playlist page no longer opens the keyboard on the name."
+    "Update all refreshes one playlist at a time and clears the spare copy before the next."
   ]
 }
