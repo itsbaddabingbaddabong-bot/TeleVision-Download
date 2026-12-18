@@ -1,8 +1,8 @@
 {
-  "versionCode": 295,
-  "versionName": "1.187",
-  "file": "TeleVision-1.187.apk",
+  "versionCode": 296,
+  "versionName": "1.188",
+  "file": "TeleVision-1.188.apk",
   "notes": [
-    "Update all playlists no longer closes the app on a large playlist."
+    "Update all loads one playlist at a time so a later playlist does not close the app."
   ]
 }
