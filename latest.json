@@ -1,8 +1,8 @@
 {
-  "versionCode": 306,
-  "versionName": "1.198",
-  "file": "TeleVision-1.198.apk",
+  "versionCode": 307,
+  "versionName": "1.199",
+  "file": "TeleVision-1.199.apk",
   "notes": [
-    "Search results stay in Movies, Series, then TV channels. Back from results does not open the keyboard."
+    "The TV guide sits inside the panel border instead of running into it."
   ]
 }
