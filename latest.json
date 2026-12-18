@@ -1,8 +1,8 @@
 {
-  "versionCode": 293,
-  "versionName": "1.185",
-  "file": "TeleVision-1.185.apk",
+  "versionCode": 294,
+  "versionName": "1.186",
+  "file": "TeleVision-1.186.apk",
   "notes": [
-    "Movies and series are back to the last saved layout."
+    "The movie and series info picture stays on the wide image that fits."
   ]
 }
