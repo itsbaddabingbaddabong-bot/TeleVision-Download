@@ -1,8 +1,8 @@
 {
-  "versionCode": 321,
-  "versionName": "1.213",
-  "file": "TeleVision-1.213.apk",
+  "versionCode": 322,
+  "versionName": "1.214",
+  "file": "TeleVision-1.214.apk",
   "notes": [
-    "The small menu cannot be moved through. Open it first, then Up and Down work."
+    "The category list no longer flashes when you select something else. A closed playlist stays selected."
   ]
 }
