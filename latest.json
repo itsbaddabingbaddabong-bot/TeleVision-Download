@@ -1,8 +1,8 @@
 {
-  "versionCode": 302,
-  "versionName": "1.194",
-  "file": "TeleVision-1.194.apk",
+  "versionCode": 303,
+  "versionName": "1.195",
+  "file": "TeleVision-1.195.apk",
   "notes": [
-    "The extra Movies and Series folders are no longer listed. Real categories only show their own titles."
+    "Back buttons are plain text. The pinned playlist name uses the column colour instead of a black bar."
   ]
 }
