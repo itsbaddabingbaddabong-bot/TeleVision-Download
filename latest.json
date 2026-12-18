@@ -1,8 +1,8 @@
 {
-  "versionCode": 280,
-  "versionName": "1.172",
-  "file": "TeleVision-1.172.apk",
+  "versionCode": 281,
+  "versionName": "1.173",
+  "file": "TeleVision-1.173.apk",
   "notes": [
-    "On full-screen live TV with nothing open, swipe up now changes to the next channel as soon as the swipe is recognised."
+    "Changing channel by swipe now opens the info bar so you can see which channel you are on."
   ]
 }
