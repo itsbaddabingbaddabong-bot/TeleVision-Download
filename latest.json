@@ -1,8 +1,8 @@
 {
-  "versionCode": 309,
-  "versionName": "1.201",
-  "file": "TeleVision-1.201.apk",
+  "versionCode": 310,
+  "versionName": "1.202",
+  "file": "TeleVision-1.202.apk",
   "notes": [
-    "The TV guide spacing is back to how it was."
+    "The TV guide fills the panel again."
   ]
 }
