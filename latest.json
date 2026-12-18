@@ -1,8 +1,8 @@
 {
-  "versionCode": 314,
-  "versionName": "1.206",
-  "file": "TeleVision-1.206.apk",
+  "versionCode": 315,
+  "versionName": "1.207",
+  "file": "TeleVision-1.207.apk",
   "notes": [
-    "Android TV boxes use the TV video surface so the picture shows on Android 14."
+    "Android TV boxes decode the picture in a way the screen can show."
   ]
 }
