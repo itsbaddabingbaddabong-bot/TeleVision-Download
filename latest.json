@@ -1,8 +1,8 @@
 {
-  "versionCode": 272,
-  "versionName": "1.164",
-  "file": "TeleVision-1.164.apk",
+  "versionCode": 273,
+  "versionName": "1.165",
+  "file": "TeleVision-1.165.apk",
   "notes": [
-    "Swipe down from the play bar opens the history boxes, and those boxes slide sideways. Swipe down again for the tools. Swipe up to go back."
+    "Hold a history box and a bin appears. Press the bin to remove that channel from history."
   ]
 }
