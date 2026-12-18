@@ -1,8 +1,8 @@
 {
-  "versionCode": 294,
-  "versionName": "1.186",
-  "file": "TeleVision-1.186.apk",
+  "versionCode": 295,
+  "versionName": "1.187",
+  "file": "TeleVision-1.187.apk",
   "notes": [
-    "The movie and series info picture stays on the wide image that fits."
+    "Update all playlists no longer closes the app on a large playlist."
   ]
 }
