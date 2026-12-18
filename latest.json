@@ -1,8 +1,8 @@
 {
-  "versionCode": 300,
-  "versionName": "1.192",
-  "file": "TeleVision-1.192.apk",
+  "versionCode": 301,
+  "versionName": "1.193",
+  "file": "TeleVision-1.193.apk",
   "notes": [
-    "Update all writes a large playlist to disk instead of holding a second copy in memory."
+    "Playlists are stored in a database. Adding and updating write straight to disk and only the open category is loaded."
   ]
 }
