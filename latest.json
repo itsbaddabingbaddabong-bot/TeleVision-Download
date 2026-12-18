@@ -1,9 +1,9 @@
 {
-  "versionCode": 286,
-  "versionName": "1.178",
-  "file": "TeleVision-1.178.apk",
+  "versionCode": 287,
+  "versionName": "1.179",
+  "file": "TeleVision-1.179.apk",
   "notes": [
-    "Back from Xtream Codes parameters returns to that playlist, not the playlist list.",
-    "Channel list scrolling does less work, so the app should feel less laggy."
+    "Back from Xtream Codes parameters goes back one page, even while TV is full screen.",
+    "The info clock no longer redraws the whole screen."
   ]
 }
