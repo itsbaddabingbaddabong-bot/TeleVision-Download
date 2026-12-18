@@ -1,8 +1,8 @@
 {
-  "versionCode": 315,
-  "versionName": "1.207",
-  "file": "TeleVision-1.207.apk",
+  "versionCode": 316,
+  "versionName": "1.208",
+  "file": "TeleVision-1.208.apk",
   "notes": [
-    "Android TV boxes decode the picture in a way the screen can show."
+    "Android 14 boxes start playback again. Play on the remote starts the channel."
   ]
 }
