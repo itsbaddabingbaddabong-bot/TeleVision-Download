@@ -1,8 +1,8 @@
 {
-  "versionCode": 279,
-  "versionName": "1.171",
-  "file": "TeleVision-1.171.apk",
+  "versionCode": 280,
+  "versionName": "1.172",
+  "file": "TeleVision-1.172.apk",
   "notes": [
-    "Live channel numbers now start again at 1 inside each group."
+    "On full-screen live TV with nothing open, swipe up now changes to the next channel as soon as the swipe is recognised."
   ]
 }
