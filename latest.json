@@ -1,8 +1,8 @@
 {
-  "versionCode": 273,
-  "versionName": "1.165",
-  "file": "TeleVision-1.165.apk",
+  "versionCode": 275,
+  "versionName": "1.167",
+  "file": "TeleVision-1.167.apk",
   "notes": [
-    "Hold a history box and a bin appears. Press the bin to remove that channel from history."
+    "On a phone, swipe up for the next row and swipe down to go back. On a remote, down is still down and up is still up."
   ]
 }
