@@ -1,8 +1,8 @@
 {
-  "versionCode": 311,
-  "versionName": "1.203",
-  "file": "TeleVision-1.203.apk",
+  "versionCode": 312,
+  "versionName": "1.204",
+  "file": "TeleVision-1.204.apk",
   "notes": [
-    "A small gap on the left and right of the TV guide so the rows do not touch the side edges."
+    "The TV guide meets the left and right edges of the panel."
   ]
 }
