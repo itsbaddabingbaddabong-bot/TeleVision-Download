@@ -1,8 +1,8 @@
 {
-  "versionCode": 303,
-  "versionName": "1.195",
-  "file": "TeleVision-1.195.apk",
+  "versionCode": 304,
+  "versionName": "1.196",
+  "file": "TeleVision-1.196.apk",
   "notes": [
-    "Back buttons are plain text. The pinned playlist name uses the column colour instead of a black bar."
+    "Back buttons sit on the page background instead of a black bar. The pinned playlist name matches the category column."
   ]
 }
