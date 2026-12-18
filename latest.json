@@ -1,8 +1,8 @@
 {
-  "versionCode": 290,
-  "versionName": "1.182",
-  "file": "TeleVision-1.182.apk",
+  "versionCode": 291,
+  "versionName": "1.183",
+  "file": "TeleVision-1.183.apk",
   "notes": [
-    "The guide no longer redraws every channel while you scroll, and channel numbers are counted once."
+    "The app opens when the saved lists are loaded. Favourites and the TV guide fill in after."
   ]
 }
