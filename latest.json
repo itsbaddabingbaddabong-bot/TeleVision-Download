@@ -1,8 +1,8 @@
 {
-  "versionCode": 291,
-  "versionName": "1.183",
-  "file": "TeleVision-1.183.apk",
+  "versionCode": 292,
+  "versionName": "1.184",
+  "file": "TeleVision-1.184.apk",
   "notes": [
-    "The app opens when the saved lists are loaded. Favourites and the TV guide fill in after."
+    "A category named Movies or Series now opens only that category."
   ]
 }
