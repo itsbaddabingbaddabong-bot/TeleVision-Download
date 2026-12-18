@@ -1,8 +1,8 @@
 {
-  "versionCode": 275,
-  "versionName": "1.167",
-  "file": "TeleVision-1.167.apk",
+  "versionCode": 276,
+  "versionName": "1.168",
+  "file": "TeleVision-1.168.apk",
   "notes": [
-    "On a phone, swipe up for the next row and swipe down to go back. On a remote, down is still down and up is still up."
+    "About now shows the TeleVision version, ExoPlayer version, and Jellyfin decoder version."
   ]
 }
