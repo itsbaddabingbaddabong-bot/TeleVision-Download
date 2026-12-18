@@ -1,8 +1,8 @@
 {
-  "versionCode": 288,
-  "versionName": "1.180",
-  "file": "TeleVision-1.180.apk",
+  "versionCode": 289,
+  "versionName": "1.181",
+  "file": "TeleVision-1.181.apk",
   "notes": [
-    "The home screen waits until saved playlists are loaded, so it no longer opens empty and locks up."
+    "Back to the 1.176 app. Back from Xtream Codes parameters now goes one page back."
   ]
 }
