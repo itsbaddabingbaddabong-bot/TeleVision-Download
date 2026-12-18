@@ -1,9 +1,8 @@
 {
-  "versionCode": 287,
-  "versionName": "1.179",
-  "file": "TeleVision-1.179.apk",
+  "versionCode": 288,
+  "versionName": "1.180",
+  "file": "TeleVision-1.180.apk",
   "notes": [
-    "Back from Xtream Codes parameters goes back one page, even while TV is full screen.",
-    "The info clock no longer redraws the whole screen."
+    "The home screen waits until saved playlists are loaded, so it no longer opens empty and locks up."
   ]
 }
