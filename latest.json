@@ -1,8 +1,8 @@
 {
-  "versionCode": 313,
-  "versionName": "1.205",
-  "file": "TeleVision-1.205.apk",
+  "versionCode": 314,
+  "versionName": "1.206",
+  "file": "TeleVision-1.206.apk",
   "notes": [
-    "Full screen on a phone fills the screen instead of leaving black bars on the sides."
+    "Android TV boxes use the TV video surface so the picture shows on Android 14."
   ]
 }
