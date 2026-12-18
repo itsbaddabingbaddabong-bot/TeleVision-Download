@@ -1,8 +1,8 @@
 {
-  "versionCode": 277,
-  "versionName": "1.169",
-  "file": "TeleVision-1.169.apk",
+  "versionCode": 278,
+  "versionName": "1.170",
+  "file": "TeleVision-1.170.apk",
   "notes": [
-    "History row drops TV guide. History is a logo only, with a down arrow to the next row. All channels, All movies and All series are removed. On a full-screen player with nothing open, swipe up or down changes channel and swipe left or right changes volume. On a remote, down is next channel and up is previous."
+    "On full-screen live TV, the volume now follows your finger as you swipe left or right."
   ]
 }
