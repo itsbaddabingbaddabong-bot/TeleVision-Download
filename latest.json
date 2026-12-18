@@ -1,8 +1,8 @@
 {
-  "versionCode": 284,
-  "versionName": "1.176",
-  "file": "TeleVision-1.176.apk",
+  "versionCode": 285,
+  "versionName": "1.177",
+  "file": "TeleVision-1.177.apk",
   "notes": [
-    "A playlist only shows under TV when Include TV channels is on. Turning that off asks you to save, then takes the playlist out of TV."
+    "The app opens straight away. Playlists fill in after, instead of sitting on a black screen while everything loads."
   ]
 }
