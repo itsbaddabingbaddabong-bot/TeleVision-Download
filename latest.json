@@ -1,8 +1,9 @@
 {
-  "versionCode": 285,
-  "versionName": "1.177",
-  "file": "TeleVision-1.177.apk",
+  "versionCode": 286,
+  "versionName": "1.178",
+  "file": "TeleVision-1.178.apk",
   "notes": [
-    "The app opens straight away. Playlists fill in after, instead of sitting on a black screen while everything loads."
+    "Back from Xtream Codes parameters returns to that playlist, not the playlist list.",
+    "Channel list scrolling does less work, so the app should feel less laggy."
   ]
 }
