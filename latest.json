@@ -1,8 +1,8 @@
 {
-  "versionCode": 308,
-  "versionName": "1.200",
-  "file": "TeleVision-1.200.apk",
+  "versionCode": 309,
+  "versionName": "1.201",
+  "file": "TeleVision-1.201.apk",
   "notes": [
-    "The TV guide sits inside the panel so the rows no longer run into the border."
+    "The TV guide spacing is back to how it was."
   ]
 }
