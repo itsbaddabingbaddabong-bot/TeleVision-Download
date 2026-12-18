@@ -1,8 +1,8 @@
 {
-  "versionCode": 271,
-  "versionName": "1.163",
-  "file": "TeleVision-1.163.apk",
+  "versionCode": 272,
+  "versionName": "1.164",
+  "file": "TeleVision-1.164.apk",
   "notes": [
-    "The live bar stays while you are using it. The TV guide stays until you go back. If the picture is paused, the bar stays until you play again, then closes after 5 seconds of nothing."
+    "Swipe down from the play bar opens the history boxes, and those boxes slide sideways. Swipe down again for the tools. Swipe up to go back."
   ]
 }
