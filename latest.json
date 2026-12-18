@@ -1,8 +1,8 @@
 {
-  "versionCode": 301,
-  "versionName": "1.193",
-  "file": "TeleVision-1.193.apk",
+  "versionCode": 302,
+  "versionName": "1.194",
+  "file": "TeleVision-1.194.apk",
   "notes": [
-    "Playlists are stored in a database. Adding and updating write straight to disk and only the open category is loaded."
+    "The extra Movies and Series folders are no longer listed. Real categories only show their own titles."
   ]
 }
