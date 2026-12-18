@@ -1,8 +1,8 @@
 {
-  "versionCode": 283,
-  "versionName": "1.175",
-  "file": "TeleVision-1.175.apk",
+  "versionCode": 285,
+  "versionName": "1.176",
+  "file": "TeleVision-1.176.apk",
   "notes": [
-    "The history logo on the live channel row is larger."
+    "A playlist only shows under TV when Include TV channels is on. Turning that off asks you to save, then takes the playlist out of TV."
   ]
 }
