@@ -1,8 +1,8 @@
 {
-  "versionCode": 304,
-  "versionName": "1.196",
-  "file": "TeleVision-1.196.apk",
+  "versionCode": 305,
+  "versionName": "1.197",
+  "file": "TeleVision-1.197.apk",
   "notes": [
-    "Back buttons sit on the page background instead of a black bar. The pinned playlist name matches the category column."
+    "The settings highlight sits inside the panel instead of running into the border."
   ]
 }
