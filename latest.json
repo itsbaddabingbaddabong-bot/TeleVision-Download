@@ -1,8 +1,8 @@
 {
-  "versionCode": 282,
-  "versionName": "1.174",
-  "file": "TeleVision-1.174.apk",
+  "versionCode": 283,
+  "versionName": "1.175",
+  "file": "TeleVision-1.175.apk",
   "notes": [
-    "Changing channel by swipe or remote shows a fixed info bar and keeps changing channel. Tap or OK opens the bar you can move through."
+    "The history logo on the live channel row is larger."
   ]
 }
