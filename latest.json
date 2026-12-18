@@ -1,8 +1,8 @@
 {
-  "versionCode": 292,
-  "versionName": "1.184",
-  "file": "TeleVision-1.184.apk",
+  "versionCode": 293,
+  "versionName": "1.185",
+  "file": "TeleVision-1.185.apk",
   "notes": [
-    "A category named Movies or Series now opens only that category."
+    "Movies and series are back to the last saved layout."
   ]
 }
