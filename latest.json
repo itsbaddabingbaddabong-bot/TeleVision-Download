@@ -1,8 +1,8 @@
 {
-  "versionCode": 319,
-  "versionName": "1.211",
-  "file": "TeleVision-1.211.apk",
+  "versionCode": 320,
+  "versionName": "1.212",
+  "file": "TeleVision-1.212.apk",
   "notes": [
-    "Settings highlight stays readable and OK opens the row. The category list is on the remote path."
+    "The slim menu ignores the remote until the menu is open."
   ]
 }
