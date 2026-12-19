@@ -1,8 +1,8 @@
 {
-  "versionCode": 326,
-  "versionName": "1.218",
-  "file": "TeleVision-1.218.apk",
+  "versionCode": 327,
+  "versionName": "1.219",
+  "file": "TeleVision-1.219.apk",
   "notes": [
-    "The extra Update available row at the top of Settings is gone. The update stays in About."
+    "A film or episode page shows the file type, such as MKV or MP4, on the details line."
   ]
 }
