@@ -1,8 +1,8 @@
 {
-  "versionCode": 327,
-  "versionName": "1.219",
-  "file": "TeleVision-1.219.apk",
+  "versionCode": 328,
+  "versionName": "1.220",
+  "file": "TeleVision-1.220.apk",
   "notes": [
-    "A film or episode page shows the file type, such as MKV or MP4, on the details line."
+    "On Movies or Series, Left and Back open the menu and leave the highlight on Movies or Series."
   ]
 }
