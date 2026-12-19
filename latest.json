@@ -1,9 +1,8 @@
 {
-  "versionCode": 323,
-  "versionName": "1.215",
-  "file": "TeleVision-1.215.apk",
+  "versionCode": 324,
+  "versionName": "1.216",
+  "file": "TeleVision-1.216.apk",
   "notes": [
-    "Picking a movie or series category opens it full screen. That category scrolls down and shows two rows of posters.",
-    "Exit highlights in the menu. Update available in About can be selected."
+    "Android 14 boxes use a TV picture window, so live TV, films and series can start instead of staying black."
   ]
 }
