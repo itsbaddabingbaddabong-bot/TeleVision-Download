@@ -1,8 +1,9 @@
 {
-  "versionCode": 322,
-  "versionName": "1.214",
-  "file": "TeleVision-1.214.apk",
+  "versionCode": 323,
+  "versionName": "1.215",
+  "file": "TeleVision-1.215.apk",
   "notes": [
-    "The category list no longer flashes when you select something else. A closed playlist stays selected."
+    "Picking a movie or series category opens it full screen. That category scrolls down and shows two rows of posters.",
+    "Exit highlights in the menu. Update available in About can be selected."
   ]
 }
