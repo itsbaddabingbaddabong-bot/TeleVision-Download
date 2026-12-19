@@ -1,8 +1,8 @@
 {
-  "versionCode": 325,
-  "versionName": "1.217",
-  "file": "TeleVision-1.217.apk",
+  "versionCode": 326,
+  "versionName": "1.218",
+  "file": "TeleVision-1.218.apk",
   "notes": [
-    "Backing out of a film or series closes it. It no longer leaves a small picture on the movie page."
+    "The extra Update available row at the top of Settings is gone. The update stays in About."
   ]
 }
