@@ -1,8 +1,8 @@
 {
-  "versionCode": 340,
-  "versionName": "1.221",
-  "file": "TeleVision-1.221.apk",
+  "versionCode": 341,
+  "versionName": "1.222",
+  "file": "TeleVision-1.222.apk",
   "notes": [
-    "Poster scrolling is smoother. Left on the first poster goes back to categories. No Exit button on the box."
+    "Category highlight follows up and down, and the list scrolls with it."
   ]
 }
