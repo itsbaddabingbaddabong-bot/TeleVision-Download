@@ -1,8 +1,8 @@
 {
-  "versionCode": 345,
-  "versionName": "1.226",
-  "file": "TeleVision-1.226.apk",
+  "versionCode": 346,
+  "versionName": "1.227",
+  "file": "TeleVision-1.227.apk",
   "notes": [
-    "Movies and series: OK opens play and skip. Down opens the options row, with no history in between."
+    "Movie controls: skip and play sit in the middle, restart is on the right, and they control the film."
   ]
 }
