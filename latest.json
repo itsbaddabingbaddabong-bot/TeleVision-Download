@@ -1,8 +1,8 @@
 {
-  "versionCode": 341,
-  "versionName": "1.222",
-  "file": "TeleVision-1.222.apk",
+  "versionCode": 342,
+  "versionName": "1.223",
+  "file": "TeleVision-1.223.apk",
   "notes": [
-    "Category highlight follows up and down, and the list scrolls with it."
+    "A playlist name stays open when you press it."
   ]
 }
