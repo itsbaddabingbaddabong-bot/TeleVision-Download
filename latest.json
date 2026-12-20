@@ -1,8 +1,8 @@
 {
-  "versionCode": 342,
-  "versionName": "1.223",
-  "file": "TeleVision-1.223.apk",
+  "versionCode": 343,
+  "versionName": "1.224",
+  "file": "TeleVision-1.224.apk",
   "notes": [
-    "A playlist name stays open when you press it."
+    "Back moves one step and stays there. A playlist name stays open."
   ]
 }
