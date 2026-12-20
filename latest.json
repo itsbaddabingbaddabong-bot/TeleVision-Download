@@ -1,8 +1,8 @@
 {
-  "versionCode": 334,
-  "versionName": "1.226",
-  "file": "TeleVision-1.226.apk",
+  "versionCode": 335,
+  "versionName": "1.227",
+  "file": "TeleVision-1.227.apk",
   "notes": [
-    "Movies and series stay beside the category as one poster row. Move right to go into the row."
+    "On the box, down moves to the next row of posters and up goes back a row."
   ]
 }
