@@ -1,8 +1,9 @@
 {
-  "versionCode": 330,
-  "versionName": "1.222",
-  "file": "TeleVision-1.222.apk",
+  "versionCode": 331,
+  "versionName": "1.223",
+  "file": "TeleVision-1.223.apk",
   "notes": [
-    "Poster scrolling stays on the poster you move to instead of jumping and flickering."
+    "Left on posters moves between posters. Back returns to the category.",
+    "Poster movement no longer jumps the row."
   ]
 }
