@@ -1,8 +1,8 @@
 {
-  "versionCode": 332,
-  "versionName": "1.224",
-  "file": "TeleVision-1.224.apk",
+  "versionCode": 333,
+  "versionName": "1.225",
+  "file": "TeleVision-1.225.apk",
   "notes": [
-    "Moving onto a category no longer jumps the posters or opens and closes the menu."
+    "Exit is gone from the box menu. Keep pressing Back to leave the app."
   ]
 }
