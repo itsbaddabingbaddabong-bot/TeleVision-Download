@@ -1,8 +1,8 @@
 {
-  "versionCode": 343,
-  "versionName": "1.224",
-  "file": "TeleVision-1.224.apk",
+  "versionCode": 344,
+  "versionName": "1.225",
+  "file": "TeleVision-1.225.apk",
   "notes": [
-    "Back moves one step and stays there. A playlist name stays open."
+    "Categories move one row at a time and stay on the same row when you come back."
   ]
 }
