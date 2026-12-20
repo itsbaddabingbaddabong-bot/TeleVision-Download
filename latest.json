@@ -1,8 +1,8 @@
 {
-  "versionCode": 338,
-  "versionName": "1.230",
-  "file": "TeleVision-1.230.apk",
+  "versionCode": 339,
+  "versionName": "1.220",
+  "file": "TeleVision-1.220.apk",
   "notes": [
-    "Posters stay the same size. Seven across, the next row still peeks in, and categories show fewer without shrinking them."
+    "This puts the app back to 1.220."
   ]
 }
