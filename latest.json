@@ -1,8 +1,8 @@
 {
-  "versionCode": 337,
-  "versionName": "1.229",
-  "file": "TeleVision-1.229.apk",
+  "versionCode": 338,
+  "versionName": "1.230",
+  "file": "TeleVision-1.230.apk",
   "notes": [
-    "Seven posters stay the same size. Down shows the next row with the one after it still in view. Categories highlight and open with OK."
+    "Posters stay the same size. Seven across, the next row still peeks in, and categories show fewer without shrinking them."
   ]
 }
