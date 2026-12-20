@@ -1,8 +1,9 @@
 {
-  "versionCode": 328,
-  "versionName": "1.220",
-  "file": "TeleVision-1.220.apk",
+  "versionCode": 329,
+  "versionName": "1.221",
+  "file": "TeleVision-1.221.apk",
   "notes": [
-    "On Movies or Series, Left and Back open the menu and leave the highlight on Movies or Series."
+    "Movies and Series open on the first playlist.",
+    "Back or Left from posters returns to the category you opened."
   ]
 }
