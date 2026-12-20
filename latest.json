@@ -1,8 +1,8 @@
 {
-  "versionCode": 344,
-  "versionName": "1.225",
-  "file": "TeleVision-1.225.apk",
+  "versionCode": 345,
+  "versionName": "1.226",
+  "file": "TeleVision-1.226.apk",
   "notes": [
-    "Categories move one row at a time and stay on the same row when you come back."
+    "Movies and series: OK opens play and skip. Down opens the options row, with no history in between."
   ]
 }
