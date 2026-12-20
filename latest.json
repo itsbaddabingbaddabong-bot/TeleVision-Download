@@ -1,8 +1,8 @@
 {
-  "versionCode": 335,
-  "versionName": "1.227",
-  "file": "TeleVision-1.227.apk",
+  "versionCode": 336,
+  "versionName": "1.228",
+  "file": "TeleVision-1.228.apk",
   "notes": [
-    "On the box, down moves to the next row of posters and up goes back a row."
+    "Movies and series show seven posters in a row. Down and up stay inside that category."
   ]
 }
