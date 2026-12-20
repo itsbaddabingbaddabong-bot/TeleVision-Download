@@ -1,8 +1,8 @@
 {
-  "versionCode": 339,
-  "versionName": "1.220",
-  "file": "TeleVision-1.220-restored.apk",
+  "versionCode": 340,
+  "versionName": "1.221",
+  "file": "TeleVision-1.221.apk",
   "notes": [
-    "This puts the app back to 1.220."
+    "Poster scrolling is smoother. Left on the first poster goes back to categories. No Exit button on the box."
   ]
 }
