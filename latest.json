@@ -1,9 +1,8 @@
 {
-  "versionCode": 331,
-  "versionName": "1.223",
-  "file": "TeleVision-1.223.apk",
+  "versionCode": 332,
+  "versionName": "1.224",
+  "file": "TeleVision-1.224.apk",
   "notes": [
-    "Left on posters moves between posters. Back returns to the category.",
-    "Poster movement no longer jumps the row."
+    "Moving onto a category no longer jumps the posters or opens and closes the menu."
   ]
 }
