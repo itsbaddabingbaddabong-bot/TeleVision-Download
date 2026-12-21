@@ -1,8 +1,8 @@
 {
-  "versionCode": 352,
-  "versionName": "1.233",
-  "file": "TeleVision-1.233.apk",
+  "versionCode": 353,
+  "versionName": "1.234",
+  "file": "TeleVision-1.234.apk",
   "notes": [
-    "On a box, OK on a live channel opens the same bar as a tap on the phone. Down changes channel and no longer leaves the app."
+    "Live TV tools are spread evenly across the bottom of the screen."
   ]
 }
