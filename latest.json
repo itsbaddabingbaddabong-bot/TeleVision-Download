@@ -1,8 +1,8 @@
 {
-  "versionCode": 350,
-  "versionName": "1.231",
-  "file": "TeleVision-1.231.apk",
+  "versionCode": 351,
+  "versionName": "1.232",
+  "file": "TeleVision-1.232.apk",
   "notes": [
-    "Settings on the box stays on the page you opened, including Accounts, Playlists and EPG."
+    "Settings highlight stays readable, and Down no longer leaves the page you are in."
   ]
 }
