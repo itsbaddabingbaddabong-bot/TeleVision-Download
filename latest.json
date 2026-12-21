@@ -1,8 +1,8 @@
 {
-  "versionCode": 346,
-  "versionName": "1.227",
-  "file": "TeleVision-1.227.apk",
+  "versionCode": 347,
+  "versionName": "1.228",
+  "file": "TeleVision-1.228.apk",
   "notes": [
-    "Movie controls: skip and play sit in the middle, restart is on the right, and they control the film."
+    "OK opens the film controls straight away, volume keys work, and a film you start is not replaced."
   ]
 }
