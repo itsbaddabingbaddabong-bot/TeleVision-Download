@@ -1,8 +1,8 @@
 {
-  "versionCode": 347,
-  "versionName": "1.228",
-  "file": "TeleVision-1.228.apk",
+  "versionCode": 348,
+  "versionName": "1.229",
+  "file": "TeleVision-1.229.apk",
   "notes": [
-    "OK opens the film controls straight away, volume keys work, and a film you start is not replaced."
+    "Movie and series posters: two rows on the box, one row on the phone."
   ]
 }
