@@ -1,8 +1,8 @@
 {
-  "versionCode": 351,
-  "versionName": "1.232",
-  "file": "TeleVision-1.232.apk",
+  "versionCode": 352,
+  "versionName": "1.233",
+  "file": "TeleVision-1.233.apk",
   "notes": [
-    "Settings highlight stays readable, and Down no longer leaves the page you are in."
+    "On a box, OK on a live channel opens the same bar as a tap on the phone. Down changes channel and no longer leaves the app."
   ]
 }
