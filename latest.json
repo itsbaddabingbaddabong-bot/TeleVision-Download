@@ -1,8 +1,8 @@
 {
-  "versionCode": 353,
-  "versionName": "1.234",
-  "file": "TeleVision-1.234.apk",
+  "versionCode": 354,
+  "versionName": "1.235",
+  "file": "TeleVision-1.235.apk",
   "notes": [
-    "Live TV tools are spread evenly across the bottom of the screen."
+    "Live TV tools keep even gaps, and Add to Favorites and Channel options are no longer cut off."
   ]
 }
