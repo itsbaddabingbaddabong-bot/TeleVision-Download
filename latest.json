@@ -1,8 +1,8 @@
 {
-  "versionCode": 361,
-  "versionName": "1.242",
-  "file": "TeleVision-1.242.apk",
+  "versionCode": 362,
+  "versionName": "1.243",
+  "file": "TeleVision-1.243.apk",
   "notes": [
-    "Changing channel leaves the first one and plays the channel you pick."
+    "Live TV stays close to the live point and reconnects a stream that stalls, on any buffer size."
   ]
 }
