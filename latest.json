@@ -1,8 +1,8 @@
 {
-  "versionCode": 365,
-  "versionName": "1.246",
-  "file": "TeleVision-1.246.apk",
+  "versionCode": 366,
+  "versionName": "1.247",
+  "file": "TeleVision-1.247.apk",
   "notes": [
-    "The channel plays inside the TV frame again. If a link is the wrong type it tries the other one once, then stays on the channel you pick."
+    "The small TV uses a picture that can actually show, and the writing beside it is only for the channel that is playing."
   ]
 }
