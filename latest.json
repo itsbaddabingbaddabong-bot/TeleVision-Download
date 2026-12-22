@@ -1,8 +1,8 @@
 {
-  "versionCode": 357,
-  "versionName": "1.238",
-  "file": "TeleVision-1.238.apk",
+  "versionCode": 358,
+  "versionName": "1.239",
+  "file": "TeleVision-1.239.apk",
   "notes": [
-    "TV guide highlight walks down four rows, then stays in the middle while the list scrolls."
+    "The update stays in About if the download is slow or fails. Press it again to retry."
   ]
 }
