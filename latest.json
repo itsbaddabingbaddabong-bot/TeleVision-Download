@@ -1,8 +1,8 @@
 {
-  "versionCode": 366,
-  "versionName": "1.247",
-  "file": "TeleVision-1.247.apk",
+  "versionCode": 367,
+  "versionName": "1.248",
+  "file": "TeleVision-1.248.apk",
   "notes": [
-    "The small TV uses a picture that can actually show, and the writing beside it is only for the channel that is playing."
+    "Android 14 box picture is back on the surface the box can actually show."
   ]
 }
