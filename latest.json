@@ -1,8 +1,8 @@
 {
-  "versionCode": 355,
-  "versionName": "1.236",
-  "file": "TeleVision-1.236.apk",
+  "versionCode": 356,
+  "versionName": "1.237",
+  "file": "TeleVision-1.237.apk",
   "notes": [
-    "The TV mini player stays at the top even when nothing is playing."
+    "Bigger mini player with a TV frame. Playlist name sits on the right, just above the guide."
   ]
 }
