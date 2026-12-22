@@ -1,8 +1,8 @@
 {
-  "versionCode": 363,
-  "versionName": "1.244",
-  "file": "TeleVision-1.244.apk",
+  "versionCode": 364,
+  "versionName": "1.245",
+  "file": "TeleVision-1.245.apk",
   "notes": [
-    "Live TV checks what the channel actually sends and keeps reading if the server cuts the connection."
+    "Live TV no longer restarts the same channel over and over. Changing channel plays the one you pick."
   ]
 }
