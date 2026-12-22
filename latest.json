@@ -1,8 +1,8 @@
 {
-  "versionCode": 364,
-  "versionName": "1.245",
-  "file": "TeleVision-1.245.apk",
+  "versionCode": 365,
+  "versionName": "1.246",
+  "file": "TeleVision-1.246.apk",
   "notes": [
-    "Live TV no longer restarts the same channel over and over. Changing channel plays the one you pick."
+    "The channel plays inside the TV frame again. If a link is the wrong type it tries the other one once, then stays on the channel you pick."
   ]
 }
