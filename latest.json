@@ -1,8 +1,8 @@
 {
-  "versionCode": 362,
-  "versionName": "1.243",
-  "file": "TeleVision-1.243.apk",
+  "versionCode": 363,
+  "versionName": "1.244",
+  "file": "TeleVision-1.244.apk",
   "notes": [
-    "Live TV stays close to the live point and reconnects a stream that stalls, on any buffer size."
+    "Live TV checks what the channel actually sends and keeps reading if the server cuts the connection."
   ]
 }
