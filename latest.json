@@ -1,8 +1,8 @@
 {
-  "versionCode": 360,
-  "versionName": "1.241",
-  "file": "TeleVision-1.241.apk",
+  "versionCode": 361,
+  "versionName": "1.242",
+  "file": "TeleVision-1.242.apk",
   "notes": [
-    "Movie and series posters show as soon as you change category, from the list already saved on the device."
+    "Changing channel leaves the first one and plays the channel you pick."
   ]
 }
