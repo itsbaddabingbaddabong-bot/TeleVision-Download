@@ -1,8 +1,8 @@
 {
-  "versionCode": 367,
-  "versionName": "1.248",
-  "file": "TeleVision-1.248.apk",
+  "versionCode": 368,
+  "versionName": "1.249",
+  "file": "TeleVision-1.249.apk",
   "notes": [
-    "Android 14 box picture is back on the surface the box can actually show."
+    "The small TV on the box now uses the same picture path as the phone."
   ]
 }
