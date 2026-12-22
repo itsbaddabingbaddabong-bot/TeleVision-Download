@@ -1,8 +1,8 @@
 {
-  "versionCode": 359,
-  "versionName": "1.240",
-  "file": "TeleVision-1.240.apk",
+  "versionCode": 360,
+  "versionName": "1.241",
+  "file": "TeleVision-1.241.apk",
   "notes": [
-    "OK on TV closes the menu and moves to categories, the same as Movies and Series."
+    "Movie and series posters show as soon as you change category, from the list already saved on the device."
   ]
 }
