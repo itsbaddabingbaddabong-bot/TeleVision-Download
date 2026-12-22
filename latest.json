@@ -1,8 +1,8 @@
 {
-  "versionCode": 354,
-  "versionName": "1.235",
-  "file": "TeleVision-1.235.apk",
+  "versionCode": 355,
+  "versionName": "1.236",
+  "file": "TeleVision-1.236.apk",
   "notes": [
-    "Live TV tools keep even gaps, and Add to Favorites and Channel options are no longer cut off."
+    "The TV mini player stays at the top even when nothing is playing."
   ]
 }
