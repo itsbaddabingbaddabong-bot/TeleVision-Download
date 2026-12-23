@@ -1,11 +1,12 @@
 {
-  "versionCode": 379,
-  "versionName": "1.260",
-  "file": "TeleVision-1.260.apk",
+  "versionCode": 380,
+  "versionName": "1.261",
+  "file": "TeleVision-1.261.apk",
   "notes": [
-    "On the box, changing channel keeps the player, so the picture should not sit black for a few seconds.",
-    "Leaving the small HEVC channel still releases the player once, so that decoder can clear.",
-    "A video frame with a wild timestamp is still shown instead of held.",
-    "Dolby sound on the box uses the software decoder. Stereo stays on the chip."
+    "Amlogic boxes keep Dolby in the app. Stereo stays on the chip. Passthrough is hidden there because it cannot send Dolby out.",
+    "Other boxes and phones: passthrough now really sends Dolby or DTS to the TV when it is on, and plays it in the app when it is off.",
+    "The video decoder choice is hidden on TV boxes. The picture stays on the chip.",
+    "The Amlogic switch only shows on an Amlogic box.",
+    "Buffer sizes, channel change, and the bad-timestamp picture fix are unchanged."
   ]
 }
