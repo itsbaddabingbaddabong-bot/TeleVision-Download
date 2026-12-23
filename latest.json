@@ -1,8 +1,8 @@
 {
-  "versionCode": 370,
-  "versionName": "1.251",
-  "file": "TeleVision-1.251.apk",
+  "versionCode": 371,
+  "versionName": "1.252",
+  "file": "TeleVision-1.252.apk",
   "notes": [
-    "Put the box player back to the one where some channels played. Removed the change that stopped every channel."
+    "A channel that starts and stops is no longer restarted in a loop. Playlists are left as they are."
   ]
 }
