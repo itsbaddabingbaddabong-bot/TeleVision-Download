@@ -1,8 +1,8 @@
 {
-  "versionCode": 404,
-  "versionName": "1.285",
-  "file": "TeleVision-1.285.apk",
+  "versionCode": 405,
+  "versionName": "1.286",
+  "file": "TeleVision-1.286.apk",
   "notes": [
-    "Add Playlist: keyboard stays closed until Username is clicked, the service card is bigger, and the name list scrolls with focus."
+    "Add Playlist card is a bit smaller, and the highlight starts on Read Card."
   ]
 }
