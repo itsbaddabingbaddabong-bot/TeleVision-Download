@@ -1,10 +1,8 @@
 {
-  "versionCode": 382,
-  "versionName": "1.263",
-  "file": "TeleVision-1.263.apk",
+  "versionCode": 383,
+  "versionName": "1.264",
+  "file": "TeleVision-1.264.apk",
   "notes": [
-    "The Settings button on the left sits a little higher, off the bottom edge.",
-    "Remote control is gone from Settings.",
-    "Accounts stays at the top of Settings."
+    "Each playlist in Settings has a tick beside the name. A yellow tick means it is on. An empty ring means it is off."
   ]
 }
