@@ -1,8 +1,8 @@
 {
-  "versionCode": 403,
-  "versionName": "1.284",
-  "file": "TeleVision-1.284.apk",
+  "versionCode": 404,
+  "versionName": "1.285",
+  "file": "TeleVision-1.285.apk",
   "notes": [
-    "Login boxes and the two options under them are centered, and sit further right."
+    "Add Playlist: keyboard stays closed until Username is clicked, the service card is bigger, and the name list scrolls with focus."
   ]
 }
