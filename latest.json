@@ -1,8 +1,8 @@
 {
-  "versionCode": 438,
-  "versionName": "1.319",
-  "file": "TeleVision-1.319.apk",
+  "versionCode": 439,
+  "versionName": "1.320",
+  "file": "TeleVision-1.320.apk",
   "notes": [
-    "The update opens the install screen instead of stopping before it."
+    "Playlists load every channel again, and the guide keeps the full listings instead of stopping at midnight."
   ]
 }
