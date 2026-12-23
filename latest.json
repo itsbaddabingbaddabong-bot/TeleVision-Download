@@ -1,8 +1,8 @@
 {
-  "versionCode": 409,
-  "versionName": "1.290",
-  "file": "TeleVision-1.290.apk",
+  "versionCode": 410,
+  "versionName": "1.291",
+  "file": "TeleVision-1.291.apk",
   "notes": [
-    "Back from a playlist returns to that name. The highlight follows the remote and does not stay on the last name."
+    "Playlists has an on/off switch to update all playlists when the app starts."
   ]
 }
