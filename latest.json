@@ -1,8 +1,8 @@
 {
-  "versionCode": 429,
-  "versionName": "1.310",
-  "file": "TeleVision-1.310.apk",
+  "versionCode": 430,
+  "versionName": "1.311",
+  "file": "TeleVision-1.311.apk",
   "notes": [
-    "The channel highlighted when the guide opens is focused, so OK and right work without moving away first."
+    "Channel names in the guide scroll more slowly."
   ]
 }
