@@ -1,8 +1,8 @@
 {
-  "versionCode": 418,
-  "versionName": "1.299",
-  "file": "TeleVision-1.299.apk",
+  "versionCode": 419,
+  "versionName": "1.300",
+  "file": "TeleVision-1.300.apk",
   "notes": [
-    "The three switches under Auto frame rate use the same inset as that row."
+    "General uses the same row inset as Playback, and the page titles line up with the writing."
   ]
 }
