@@ -1,8 +1,8 @@
 {
-  "versionCode": 375,
-  "versionName": "1.256",
-  "file": "TeleVision-1.256.apk",
+  "versionCode": 376,
+  "versionName": "1.257",
+  "file": "TeleVision-1.257.apk",
   "notes": [
-    "On the box the live picture is drawn by the chip itself, so the window is no longer blocking it."
+    "Jellyfin decoder is now 1.9. ExoPlayer moved to 1.9 with it. The picture path is unchanged."
   ]
 }
