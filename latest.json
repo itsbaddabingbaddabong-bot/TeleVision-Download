@@ -1,8 +1,8 @@
 {
-  "versionCode": 417,
-  "versionName": "1.298",
-  "file": "TeleVision-1.298.apk",
+  "versionCode": 418,
+  "versionName": "1.299",
+  "file": "TeleVision-1.299.apk",
   "notes": [
-    "Playback opens on the option that is already selected. Down and Up move to the selected option on the next row."
+    "The three switches under Auto frame rate use the same inset as that row."
   ]
 }
