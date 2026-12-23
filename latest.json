@@ -1,8 +1,8 @@
 {
-  "versionCode": 372,
-  "versionName": "1.253",
-  "file": "TeleVision-1.253.apk",
+  "versionCode": 373,
+  "versionName": "1.254",
+  "file": "TeleVision-1.254.apk",
   "notes": [
-    "Full HD channels on the box are drawn on the picture chip, so the picture does not freeze."
+    "The live picture stays on one player, so the box chip is not opened again and again."
   ]
 }
