@@ -1,8 +1,8 @@
 {
-  "versionCode": 419,
-  "versionName": "1.300",
-  "file": "TeleVision-1.300.apk",
+  "versionCode": 420,
+  "versionName": "1.301",
+  "file": "TeleVision-1.301.apk",
   "notes": [
-    "General uses the same row inset as Playback, and the page titles line up with the writing."
+    "Channel menu: Favorites, My list, Record, Custom recording, Open in external player. Long-press OK on the box. Yellow star on favourites."
   ]
 }
