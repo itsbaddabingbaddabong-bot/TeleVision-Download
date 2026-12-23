@@ -1,9 +1,10 @@
 {
-  "versionCode": 377,
-  "versionName": "1.258",
-  "file": "TeleVision-1.258.apk",
+  "versionCode": 378,
+  "versionName": "1.259",
+  "file": "TeleVision-1.259.apk",
   "notes": [
-    "On the box, a small HEVC channel no longer asks the chip for a 4K buffer.",
+    "On the box, a video frame with a wild timestamp is shown instead of held, so it cannot fill the decoder.",
+    "The low-latency flag is gone. It did not stop the 4K buffer on the small HEVC channel.",
     "Dolby sound on the box uses the software decoder. Stereo stays on the chip.",
     "Changing channel releases the player before the next one opens."
   ]
