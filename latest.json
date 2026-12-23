@@ -1,8 +1,8 @@
 {
-  "versionCode": 410,
-  "versionName": "1.291",
-  "file": "TeleVision-1.291.apk",
+  "versionCode": 411,
+  "versionName": "1.292",
+  "file": "TeleVision-1.292.apk",
   "notes": [
-    "Playlists has an on/off switch to update all playlists when the app starts."
+    "The update-on-start switch lines up with the other playlist rows, with space around the words and the switch."
   ]
 }
