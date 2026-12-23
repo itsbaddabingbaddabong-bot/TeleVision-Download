@@ -1,8 +1,8 @@
 {
-  "versionCode": 373,
-  "versionName": "1.254",
-  "file": "TeleVision-1.254.apk",
+  "versionCode": 375,
+  "versionName": "1.256",
+  "file": "TeleVision-1.256.apk",
   "notes": [
-    "The live picture stays on one player, so the box chip is not opened again and again."
+    "On the box the live picture is drawn by the chip itself, so the window is no longer blocking it."
   ]
 }
