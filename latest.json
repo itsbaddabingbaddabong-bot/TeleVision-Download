@@ -1,8 +1,8 @@
 {
-  "versionCode": 393,
-  "versionName": "1.274",
-  "file": "TeleVision-1.274.apk",
+  "versionCode": 394,
+  "versionName": "1.275",
+  "file": "TeleVision-1.275.apk",
   "notes": [
-    "EPG is no longer a separate settings page. Updating a playlist also updates its guide."
+    "Backing out of Add playlist returns to the same layout you left, with the side menu and playlist column still open."
   ]
 }
