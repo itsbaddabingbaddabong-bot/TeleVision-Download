@@ -1,8 +1,8 @@
 {
-  "versionCode": 395,
-  "versionName": "1.276",
-  "file": "TeleVision-1.276.apk",
+  "versionCode": 396,
+  "versionName": "1.277",
+  "file": "TeleVision-1.277.apk",
   "notes": [
-    "Add playlist is two panels. The card is on the left. Playlist names are on the right, with Cancel as the last row."
+    "Add playlist opens straight on the new screen. Back and Cancel return without rebuilding the guide."
   ]
 }
