@@ -1,8 +1,8 @@
 {
-  "versionCode": 422,
-  "versionName": "1.303",
-  "file": "TeleVision-1.303.apk",
+  "versionCode": 423,
+  "versionName": "1.304",
+  "file": "TeleVision-1.304.apk",
   "notes": [
-    "The channel number only takes the space it needs. A short category sits close to the logo. A long one still lines up."
+    "My list opens straight onto My TV programs and moves like Settings."
   ]
 }
