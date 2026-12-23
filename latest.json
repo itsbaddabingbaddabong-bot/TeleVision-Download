@@ -1,8 +1,8 @@
 {
-  "versionCode": 392,
-  "versionName": "1.273",
-  "file": "TeleVision-1.273.apk",
+  "versionCode": 393,
+  "versionName": "1.274",
+  "file": "TeleVision-1.274.apk",
   "notes": [
-    "Backing out of a settings page leaves the highlight on the row you opened, instead of jumping back to the top."
+    "EPG is no longer a separate settings page. Updating a playlist also updates its guide."
   ]
 }
