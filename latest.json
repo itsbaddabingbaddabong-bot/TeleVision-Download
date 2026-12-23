@@ -1,8 +1,8 @@
 {
-  "versionCode": 413,
-  "versionName": "1.294",
-  "file": "TeleVision-1.294.apk",
+  "versionCode": 414,
+  "versionName": "1.295",
+  "file": "TeleVision-1.295.apk",
   "notes": [
-    "EPG is no longer listed inside a playlist. Guides still update with the playlist and from EPG in Settings."
+    "Inside a playlist, Update on app start and Update interval are gone. The switch on the playlist list still updates every playlist when the app opens."
   ]
 }
