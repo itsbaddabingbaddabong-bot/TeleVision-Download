@@ -1,8 +1,8 @@
 {
-  "versionCode": 402,
-  "versionName": "1.283",
-  "file": "TeleVision-1.283.apk",
+  "versionCode": 403,
+  "versionName": "1.284",
+  "file": "TeleVision-1.284.apk",
   "notes": [
-    "Xtream, Codes and the playlist name are centered up and down on the login screen."
+    "Login boxes and the two options under them are centered, and sit further right."
   ]
 }
