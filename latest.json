@@ -1,8 +1,8 @@
 {
-  "versionCode": 426,
-  "versionName": "1.307",
-  "file": "TeleVision-1.307.apk",
+  "versionCode": 427,
+  "versionName": "1.308",
+  "file": "TeleVision-1.308.apk",
   "notes": [
-    "The guide highlighter uses the skin focus colour. What's on stays blue."
+    "Guide times sit on :00 and :30, only where a programme starts or finishes, and the top text is bigger."
   ]
 }
