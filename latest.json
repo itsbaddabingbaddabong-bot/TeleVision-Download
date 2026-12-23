@@ -1,8 +1,8 @@
 {
-  "versionCode": 406,
-  "versionName": "1.287",
-  "file": "TeleVision-1.287.apk",
+  "versionCode": 407,
+  "versionName": "1.288",
+  "file": "TeleVision-1.288.apk",
   "notes": [
-    "Add Playlist: the service box is wider and the playlist names box is narrower."
+    "Add Playlist card is smaller. The service box stays wide."
   ]
 }
