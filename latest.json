@@ -1,8 +1,8 @@
 {
-  "versionCode": 425,
-  "versionName": "1.306",
-  "file": "TeleVision-1.306.apk",
+  "versionCode": 426,
+  "versionName": "1.307",
+  "file": "TeleVision-1.307.apk",
   "notes": [
-    "What's on stays blue. A separate highlighter moves left and right through later programmes. Recording uses the programme the highlighter is on."
+    "The guide highlighter uses the skin focus colour. What's on stays blue."
   ]
 }
