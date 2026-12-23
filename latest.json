@@ -1,8 +1,8 @@
 {
-  "versionCode": 405,
-  "versionName": "1.286",
-  "file": "TeleVision-1.286.apk",
+  "versionCode": 406,
+  "versionName": "1.287",
+  "file": "TeleVision-1.287.apk",
   "notes": [
-    "Add Playlist card is a bit smaller, and the highlight starts on Read Card."
+    "Add Playlist: the service box is wider and the playlist names box is narrower."
   ]
 }
