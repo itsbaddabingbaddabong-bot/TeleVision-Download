@@ -1,8 +1,8 @@
 {
-  "versionCode": 432,
-  "versionName": "1.313",
-  "file": "TeleVision-1.313.apk",
+  "versionCode": 433,
+  "versionName": "1.314",
+  "file": "TeleVision-1.314.apk",
   "notes": [
-    "Startup opens straight on All instead of building the last category and then switching."
+    "Startup no longer waits on the category index, and the guide only builds the next 8 hours so it settles straight away."
   ]
 }
