@@ -1,8 +1,8 @@
 {
-  "versionCode": 427,
-  "versionName": "1.308",
-  "file": "TeleVision-1.308.apk",
+  "versionCode": 428,
+  "versionName": "1.309",
+  "file": "TeleVision-1.309.apk",
   "notes": [
-    "Guide times sit on :00 and :30, only where a programme starts or finishes, and the top text is bigger."
+    "Guide times lock to :00 and :30. A programme a few minutes off the half hour is pulled back onto it."
   ]
 }
