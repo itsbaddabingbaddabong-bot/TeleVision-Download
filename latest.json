@@ -1,8 +1,10 @@
 {
-  "versionCode": 376,
-  "versionName": "1.257",
-  "file": "TeleVision-1.257.apk",
+  "versionCode": 377,
+  "versionName": "1.258",
+  "file": "TeleVision-1.258.apk",
   "notes": [
-    "Jellyfin decoder is now 1.9. ExoPlayer moved to 1.9 with it. The picture path is unchanged."
+    "On the box, a small HEVC channel no longer asks the chip for a 4K buffer.",
+    "Dolby sound on the box uses the software decoder. Stereo stays on the chip.",
+    "Changing channel releases the player before the next one opens."
   ]
 }
