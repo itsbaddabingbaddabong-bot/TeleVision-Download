@@ -1,8 +1,10 @@
 {
-  "versionCode": 381,
-  "versionName": "1.262",
-  "file": "TeleVision-1.262.apk",
+  "versionCode": 382,
+  "versionName": "1.263",
+  "file": "TeleVision-1.263.apk",
   "notes": [
-    "Accounts is the first item in Settings."
+    "The Settings button on the left sits a little higher, off the bottom edge.",
+    "Remote control is gone from Settings.",
+    "Accounts stays at the top of Settings."
   ]
 }
