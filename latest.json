@@ -1,8 +1,8 @@
 {
-  "versionCode": 400,
-  "versionName": "1.281",
-  "file": "TeleVision-1.281.apk",
+  "versionCode": 401,
+  "versionName": "1.282",
+  "file": "TeleVision-1.282.apk",
   "notes": [
-    "Xtream login: Back lines up under Next, the boxes sit further right, and the title lines up with the form."
+    "Xtream and Codes are larger on the login screen."
   ]
 }
