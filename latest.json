@@ -1,8 +1,8 @@
 {
-  "versionCode": 436,
-  "versionName": "1.317",
-  "file": "TeleVision-1.317.apk",
+  "versionCode": 437,
+  "versionName": "1.318",
+  "file": "TeleVision-1.318.apk",
   "notes": [
-    "Closing a playlist name only folds the categories and leaves the guide as it was."
+    "The guide reads the full Aurora listings instead of stopping around midnight."
   ]
 }
