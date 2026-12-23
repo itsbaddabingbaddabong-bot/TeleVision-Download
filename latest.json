@@ -1,8 +1,8 @@
 {
-  "versionCode": 434,
-  "versionName": "1.315",
-  "file": "TeleVision-1.315.apk",
+  "versionCode": 435,
+  "versionName": "1.316",
+  "file": "TeleVision-1.316.apk",
   "notes": [
-    "The guide no longer loads every channel. With the start options off it opens the first category of the first playlist, and the playlist name on its own shows no channels."
+    "The guide keeps moving forward in time after you open the categories and come back."
   ]
 }
