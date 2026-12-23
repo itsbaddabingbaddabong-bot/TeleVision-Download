@@ -1,8 +1,8 @@
 {
-  "versionCode": 398,
-  "versionName": "1.279",
-  "file": "TeleVision-1.279.apk",
+  "versionCode": 399,
+  "versionName": "1.280",
+  "file": "TeleVision-1.280.apk",
   "notes": [
-    "Xtream Codes login is centered. Next lines up with Username and Back lines up with Password."
+    "Xtream Codes is larger and centered beside the login boxes. Next and Back sit on the right edge."
   ]
 }
