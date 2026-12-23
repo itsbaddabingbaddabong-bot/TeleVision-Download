@@ -1,8 +1,8 @@
 {
-  "versionCode": 431,
-  "versionName": "1.312",
-  "file": "TeleVision-1.312.apk",
+  "versionCode": 432,
+  "versionName": "1.313",
+  "file": "TeleVision-1.313.apk",
   "notes": [
-    "Search no longer has the live picture sitting on top of the box."
+    "Startup opens straight on All instead of building the last category and then switching."
   ]
 }
