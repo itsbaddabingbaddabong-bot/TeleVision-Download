@@ -1,8 +1,8 @@
 {
-  "versionCode": 391,
-  "versionName": "1.272",
-  "file": "TeleVision-1.272.apk",
+  "versionCode": 392,
+  "versionName": "1.273",
+  "file": "TeleVision-1.273.apk",
   "notes": [
-    "Each settings page now has its name fixed at the top: Settings, General, Appearance, About, Playback, Playlists and EPG."
+    "Backing out of a settings page leaves the highlight on the row you opened, instead of jumping back to the top."
   ]
 }
