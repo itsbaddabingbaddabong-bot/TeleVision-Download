@@ -1,8 +1,8 @@
 {
-  "versionCode": 421,
-  "versionName": "1.302",
-  "file": "TeleVision-1.302.apk",
+  "versionCode": 422,
+  "versionName": "1.303",
+  "file": "TeleVision-1.303.apk",
   "notes": [
-    "Channel numbers sit closer to the logo, and the favourite star is a bit bigger."
+    "The channel number only takes the space it needs. A short category sits close to the logo. A long one still lines up."
   ]
 }
