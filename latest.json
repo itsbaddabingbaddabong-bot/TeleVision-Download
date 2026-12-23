@@ -1,8 +1,8 @@
 {
-  "versionCode": 430,
-  "versionName": "1.311",
-  "file": "TeleVision-1.311.apk",
+  "versionCode": 431,
+  "versionName": "1.312",
+  "file": "TeleVision-1.312.apk",
   "notes": [
-    "Channel names in the guide scroll more slowly."
+    "Search no longer has the live picture sitting on top of the box."
   ]
 }
