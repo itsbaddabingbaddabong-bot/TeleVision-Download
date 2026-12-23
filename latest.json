@@ -1,8 +1,8 @@
 {
-  "versionCode": 394,
-  "versionName": "1.275",
-  "file": "TeleVision-1.275.apk",
+  "versionCode": 395,
+  "versionName": "1.276",
+  "file": "TeleVision-1.276.apk",
   "notes": [
-    "Backing out of Add playlist returns to the same layout you left, with the side menu and playlist column still open."
+    "Add playlist is two panels. The card is on the left. Playlist names are on the right, with Cancel as the last row."
   ]
 }
