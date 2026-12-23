@@ -1,8 +1,8 @@
 {
-  "versionCode": 433,
-  "versionName": "1.314",
-  "file": "TeleVision-1.314.apk",
+  "versionCode": 434,
+  "versionName": "1.315",
+  "file": "TeleVision-1.315.apk",
   "notes": [
-    "Startup no longer waits on the category index, and the guide only builds the next 8 hours so it settles straight away."
+    "The guide no longer loads every channel. With the start options off it opens the first category of the first playlist, and the playlist name on its own shows no channels."
   ]
 }
