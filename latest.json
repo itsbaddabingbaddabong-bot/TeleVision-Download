@@ -1,8 +1,9 @@
 {
-  "versionCode": 383,
-  "versionName": "1.264",
-  "file": "TeleVision-1.264.apk",
+  "versionCode": 384,
+  "versionName": "1.265",
+  "file": "TeleVision-1.265.apk",
   "notes": [
-    "Each playlist in Settings has a tick beside the name. A yellow tick means it is on. An empty ring means it is off."
+    "The series count on a playlist is no longer cut off.",
+    "The highlight in Playlists has space before the first letter."
   ]
 }
