@@ -1,8 +1,8 @@
 {
-  "versionCode": 414,
-  "versionName": "1.295",
-  "file": "TeleVision-1.295.apk",
+  "versionCode": 415,
+  "versionName": "1.296",
+  "file": "TeleVision-1.296.apk",
   "notes": [
-    "Inside a playlist, Update on app start and Update interval are gone. The switch on the playlist list still updates every playlist when the app opens."
+    "Playlist rows line up, and the highlight sits clear of the words and the switch."
   ]
 }
