@@ -1,8 +1,8 @@
 {
-  "versionCode": 412,
-  "versionName": "1.293",
-  "file": "TeleVision-1.293.apk",
+  "versionCode": 413,
+  "versionName": "1.294",
+  "file": "TeleVision-1.294.apk",
   "notes": [
-    "Playlist name is a row. Click it to open a screen and change the name."
+    "EPG is no longer listed inside a playlist. Guides still update with the playlist and from EPG in Settings."
   ]
 }
