@@ -1,8 +1,8 @@
 {
-  "versionCode": 408,
-  "versionName": "1.289",
-  "file": "TeleVision-1.289.apk",
+  "versionCode": 409,
+  "versionName": "1.290",
+  "file": "TeleVision-1.290.apk",
   "notes": [
-    "Add Playlist card is a middle size. Right from the card goes to the first playlist name."
+    "Back from a playlist returns to that name. The highlight follows the remote and does not stay on the last name."
   ]
 }
