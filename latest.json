@@ -1,9 +1,8 @@
 {
-  "versionCode": 384,
-  "versionName": "1.265",
-  "file": "TeleVision-1.265.apk",
+  "versionCode": 385,
+  "versionName": "1.266",
+  "file": "TeleVision-1.266.apk",
   "notes": [
-    "The series count on a playlist is no longer cut off.",
-    "The highlight in Playlists has space before the first letter."
+    "Settings is a bit wider on the box so the channel, movie and series counts stay on one line."
   ]
 }
