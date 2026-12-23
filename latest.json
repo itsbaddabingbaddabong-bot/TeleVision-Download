@@ -1,8 +1,8 @@
 {
-  "versionCode": 388,
-  "versionName": "1.269",
-  "file": "TeleVision-1.269.apk",
+  "versionCode": 389,
+  "versionName": "1.270",
+  "file": "TeleVision-1.270.apk",
   "notes": [
-    "In Settings, only the row you are on is highlighted. Opening About or any other category does not leave it marked. Buffer and the other choices still stay on the one you picked."
+    "Settings is a little narrower again so the time labels along the top of the guide are not covered. The playlist counts still stay on one line."
   ]
 }
