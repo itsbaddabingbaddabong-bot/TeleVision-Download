@@ -1,8 +1,8 @@
 {
-  "versionCode": 423,
-  "versionName": "1.304",
-  "file": "TeleVision-1.304.apk",
+  "versionCode": 424,
+  "versionName": "1.305",
+  "file": "TeleVision-1.305.apk",
   "notes": [
-    "My list opens straight onto My TV programs and moves like Settings."
+    "The guide highlights only the programme you are on. The channel number and name turn yellow, and a long name scrolls. A circle on the time bar drops a line through the grid at the exact time."
   ]
 }
