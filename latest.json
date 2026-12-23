@@ -1,8 +1,8 @@
 {
-  "versionCode": 371,
-  "versionName": "1.252",
-  "file": "TeleVision-1.252.apk",
+  "versionCode": 372,
+  "versionName": "1.253",
+  "file": "TeleVision-1.253.apk",
   "notes": [
-    "A channel that starts and stops is no longer restarted in a loop. Playlists are left as they are."
+    "Full HD channels on the box are drawn on the picture chip, so the picture does not freeze."
   ]
 }
