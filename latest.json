@@ -1,8 +1,8 @@
 {
-  "versionCode": 420,
-  "versionName": "1.301",
-  "file": "TeleVision-1.301.apk",
+  "versionCode": 421,
+  "versionName": "1.302",
+  "file": "TeleVision-1.302.apk",
   "notes": [
-    "Channel menu: Favorites, My list, Record, Custom recording, Open in external player. Long-press OK on the box. Yellow star on favourites."
+    "Channel numbers sit closer to the logo, and the favourite star is a bit bigger."
   ]
 }
