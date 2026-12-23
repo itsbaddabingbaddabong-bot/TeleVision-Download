@@ -1,8 +1,8 @@
 {
-  "versionCode": 437,
-  "versionName": "1.318",
-  "file": "TeleVision-1.318.apk",
+  "versionCode": 438,
+  "versionName": "1.319",
+  "file": "TeleVision-1.319.apk",
   "notes": [
-    "The guide reads the full Aurora listings instead of stopping around midnight."
+    "The update opens the install screen instead of stopping before it."
   ]
 }
