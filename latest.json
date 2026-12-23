@@ -1,8 +1,8 @@
 {
-  "versionCode": 416,
-  "versionName": "1.297",
-  "file": "TeleVision-1.297.apk",
+  "versionCode": 417,
+  "versionName": "1.298",
+  "file": "TeleVision-1.298.apk",
   "notes": [
-    "Username and password open their own screen, like playlist name. The Xtream Codes rows use the same inset."
+    "Playback opens on the option that is already selected. Down and Up move to the selected option on the next row."
   ]
 }
