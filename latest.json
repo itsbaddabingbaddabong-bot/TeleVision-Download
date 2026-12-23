@@ -1,12 +1,8 @@
 {
-  "versionCode": 380,
-  "versionName": "1.261",
-  "file": "TeleVision-1.261.apk",
+  "versionCode": 381,
+  "versionName": "1.262",
+  "file": "TeleVision-1.262.apk",
   "notes": [
-    "Amlogic boxes keep Dolby in the app. Stereo stays on the chip. Passthrough is hidden there because it cannot send Dolby out.",
-    "Other boxes and phones: passthrough now really sends Dolby or DTS to the TV when it is on, and plays it in the app when it is off.",
-    "The video decoder choice is hidden on TV boxes. The picture stays on the chip.",
-    "The Amlogic switch only shows on an Amlogic box.",
-    "Buffer sizes, channel change, and the bad-timestamp picture fix are unchanged."
+    "Accounts is the first item in Settings."
   ]
 }
