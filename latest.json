@@ -1,8 +1,8 @@
 {
-  "versionCode": 387,
-  "versionName": "1.268",
-  "file": "TeleVision-1.268.apk",
+  "versionCode": 388,
+  "versionName": "1.269",
+  "file": "TeleVision-1.269.apk",
   "notes": [
-    "Settings categories no longer stay highlighted after you open them. The highlight only sits on the row you are on. Choices such as buffer size still stay on the one you picked."
+    "In Settings, only the row you are on is highlighted. Opening About or any other category does not leave it marked. Buffer and the other choices still stay on the one you picked."
   ]
 }
