@@ -1,8 +1,8 @@
 {
-  "versionCode": 428,
-  "versionName": "1.309",
-  "file": "TeleVision-1.309.apk",
+  "versionCode": 429,
+  "versionName": "1.310",
+  "file": "TeleVision-1.310.apk",
   "notes": [
-    "Guide times lock to :00 and :30. A programme a few minutes off the half hour is pulled back onto it."
+    "The channel highlighted when the guide opens is focused, so OK and right work without moving away first."
   ]
 }
