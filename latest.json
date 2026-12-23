@@ -1,8 +1,8 @@
 {
-  "versionCode": 396,
-  "versionName": "1.277",
-  "file": "TeleVision-1.277.apk",
+  "versionCode": 397,
+  "versionName": "1.278",
+  "file": "TeleVision-1.278.apk",
   "notes": [
-    "Add playlist opens straight on the new screen. Back and Cancel return without rebuilding the guide."
+    "About shows Update available as the first line, as soon as a newer version is found."
   ]
 }
