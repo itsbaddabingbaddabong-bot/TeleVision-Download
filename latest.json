@@ -1,8 +1,8 @@
 {
-  "versionCode": 368,
-  "versionName": "1.249",
-  "file": "TeleVision-1.249.apk",
+  "versionCode": 369,
+  "versionName": "1.250",
+  "file": "TeleVision-1.250.apk",
   "notes": [
-    "The small TV on the box now uses the same picture path as the phone."
+    "The Amlogic box was already decoding the channel. The picture is now drawn on top of the screen so you can see it."
   ]
 }
