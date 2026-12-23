@@ -1,8 +1,8 @@
 {
-  "versionCode": 386,
-  "versionName": "1.267",
-  "file": "TeleVision-1.267.apk",
+  "versionCode": 387,
+  "versionName": "1.268",
+  "file": "TeleVision-1.268.apk",
   "notes": [
-    "Opening Settings closes the playlist categories. They stay closed inside Settings, including Add playlist, and open again when you leave Settings."
+    "Settings categories no longer stay highlighted after you open them. The highlight only sits on the row you are on. Choices such as buffer size still stay on the one you picked."
   ]
 }
