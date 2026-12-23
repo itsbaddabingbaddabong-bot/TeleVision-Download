@@ -1,8 +1,8 @@
 {
-  "versionCode": 385,
-  "versionName": "1.266",
-  "file": "TeleVision-1.266.apk",
+  "versionCode": 386,
+  "versionName": "1.267",
+  "file": "TeleVision-1.267.apk",
   "notes": [
-    "Settings is a bit wider on the box so the channel, movie and series counts stay on one line."
+    "Opening Settings closes the playlist categories. They stay closed inside Settings, including Add playlist, and open again when you leave Settings."
   ]
 }
