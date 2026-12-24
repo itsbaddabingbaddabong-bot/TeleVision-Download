@@ -1,8 +1,8 @@
 {
-  "versionCode": 495,
-  "versionName": "1.376",
-  "file": "TeleVision-1.376.apk",
+  "versionCode": 496,
+  "versionName": "1.377",
+  "file": "TeleVision-1.377.apk",
   "notes": [
-    "Long category names scroll. Playlists title is centred and matches Settings. Accounts title matches the other settings titles."
+    "On startup the highlight sits on the first category, not the playlist name."
   ]
 }
