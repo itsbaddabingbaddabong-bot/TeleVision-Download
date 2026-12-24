@@ -1,10 +1,9 @@
 {
-  "versionCode": 500,
-  "versionName": "1.381",
-  "file": "TeleVision-1.381.apk",
+  "versionCode": 501,
+  "versionName": "1.382",
+  "file": "TeleVision-1.382.apk",
   "notes": [
-    "The guide is back. The fullscreen overlay that was covering it has been removed.",
-    "Left from the guide should land on the open category, not the playlist name.",
-    "Opening the menu should go to TV, Movies or Series without flashing Search."
+    "OK controls are in their own window, and only while fullscreen is open.",
+    "That window is removed as soon as you leave fullscreen, so it should not cover the guide."
   ]
 }
