@@ -1,8 +1,8 @@
 {
-  "versionCode": 494,
-  "versionName": "1.375",
-  "file": "TeleVision-1.375.apk",
+  "versionCode": 495,
+  "versionName": "1.376",
+  "file": "TeleVision-1.376.apk",
   "notes": [
-    "The category highlight stays on the open category until you move it."
+    "Long category names scroll. Playlists title is centred and matches Settings. Accounts title matches the other settings titles."
   ]
 }
