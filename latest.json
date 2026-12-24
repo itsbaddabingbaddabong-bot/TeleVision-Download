@@ -1,8 +1,8 @@
 {
-  "versionCode": 474,
-  "versionName": "1.355",
-  "file": "TeleVision-1.355.apk",
+  "versionCode": 475,
+  "versionName": "1.356",
+  "file": "TeleVision-1.356.apk",
   "notes": [
-    "The fullscreen experiment is reverted. This is the last build that opened."
+    "Fullscreen uses the same player, drawn above the black layer. The preview stays behind the window."
   ]
 }
