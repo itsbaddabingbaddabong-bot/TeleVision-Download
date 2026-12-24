@@ -1,8 +1,8 @@
 {
-  "versionCode": 477,
-  "versionName": "1.358",
-  "file": "TeleVision-1.358.apk",
+  "versionCode": 478,
+  "versionName": "1.359",
+  "file": "TeleVision-1.359.apk",
   "notes": [
-    "Fullscreen change removed. This is the last build that opened."
+    "Preview stays on the same surface. Fullscreen uses the old player view on the same player."
   ]
 }
