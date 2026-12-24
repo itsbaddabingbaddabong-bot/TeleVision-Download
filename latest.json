@@ -1,8 +1,8 @@
 {
-  "versionCode": 490,
-  "versionName": "1.371",
-  "file": "TeleVision-1.371.apk",
+  "versionCode": 491,
+  "versionName": "1.372",
+  "file": "TeleVision-1.372.apk",
   "notes": [
-    "Guide up and down stays on the programme that is on, instead of the earlier one in the same column."
+    "Hold a programme that has not started and Remind sits between My list and Record. It is saved under My reminders."
   ]
 }
