@@ -1,8 +1,8 @@
 {
-  "versionCode": 447,
-  "versionName": "1.328",
-  "file": "TeleVision-1.328.apk",
+  "versionCode": 448,
+  "versionName": "1.329",
+  "file": "TeleVision-1.329.apk",
   "notes": [
-    "Settings menu restored: Accounts first, Remote and EPG removed, highlight only on the row you are on."
+    "My list opens like Settings again, starting on My TV programs."
   ]
 }
