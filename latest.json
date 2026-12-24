@@ -1,8 +1,8 @@
 {
-  "versionCode": 480,
-  "versionName": "1.361",
-  "file": "TeleVision-1.361.apk",
+  "versionCode": 481,
+  "versionName": "1.362",
+  "file": "TeleVision-1.362.apk",
   "notes": [
-    "Fullscreen picture attaches on the first OK instead of waiting for a second press."
+    "Fullscreen starts playing on its own. You should not need to open the controls and press play."
   ]
 }
