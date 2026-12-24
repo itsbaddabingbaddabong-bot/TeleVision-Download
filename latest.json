@@ -1,9 +1,8 @@
 {
-  "versionCode": 501,
-  "versionName": "1.382",
-  "file": "TeleVision-1.382.apk",
+  "versionCode": 502,
+  "versionName": "1.374",
+  "file": "TeleVision-1.374.apk",
   "notes": [
-    "OK controls are in their own window, and only while fullscreen is open.",
-    "That window is removed as soon as you leave fullscreen, so it should not cover the guide."
+    "This is build 1.374 again."
   ]
 }
