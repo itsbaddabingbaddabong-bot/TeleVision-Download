@@ -1,8 +1,8 @@
 {
-  "versionCode": 487,
-  "versionName": "1.368",
-  "file": "TeleVision-1.368.apk",
+  "versionCode": 488,
+  "versionName": "1.369",
+  "file": "TeleVision-1.369.apk",
   "notes": [
-    "Channel numbers start on the left. Spare room for the other digits and the star is on the right, so logos still line up."
+    "One spare digit now sits in front of the channel number. The other stays after it, then the star."
   ]
 }
