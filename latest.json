@@ -1,8 +1,8 @@
 {
-  "versionCode": 451,
-  "versionName": "1.332",
-  "file": "TeleVision-1.332.apk",
+  "versionCode": 453,
+  "versionName": "1.334",
+  "file": "TeleVision-1.334.apk",
   "notes": [
-    "Playback matches 1.316 again: no video decoder on a TV box, Amlogic fix only on Amlogic, passthrough only on other boxes."
+    "Playback stays as it is, except a TV box hides the video decoder, Amlogic only shows the Amlogic fix, and other boxes keep audio passthrough."
   ]
 }
