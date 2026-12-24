@@ -1,8 +1,8 @@
 {
-  "versionCode": 458,
-  "versionName": "1.339",
-  "file": "TeleVision-1.339.apk",
+  "versionCode": 459,
+  "versionName": "1.340",
+  "file": "TeleVision-1.340.apk",
   "notes": [
-    "The guide opens with the highlight on the first channel."
+    "Settings opens on the option that is already chosen, and Down lands on that one first."
   ]
 }
