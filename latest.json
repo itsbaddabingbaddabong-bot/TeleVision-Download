@@ -1,8 +1,8 @@
 {
-  "versionCode": 479,
-  "versionName": "1.360",
-  "file": "TeleVision-1.360.apk",
+  "versionCode": 480,
+  "versionName": "1.361",
+  "file": "TeleVision-1.361.apk",
   "notes": [
-    "Fullscreen picture is drawn in front of the black page. Preview is unchanged."
+    "Fullscreen picture attaches on the first OK instead of waiting for a second press."
   ]
 }
