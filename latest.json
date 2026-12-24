@@ -1,8 +1,8 @@
 {
-  "versionCode": 473,
-  "versionName": "1.354",
-  "file": "TeleVision-1.354.apk",
+  "versionCode": 474,
+  "versionName": "1.355",
+  "file": "TeleVision-1.355.apk",
   "notes": [
-    "Fullscreen keeps the same player. The full-screen surface is translucent so the picture shows and the app stays open."
+    "The fullscreen experiment is reverted. This is the last build that opened."
   ]
 }
