@@ -1,8 +1,8 @@
 {
-  "versionCode": 450,
-  "versionName": "1.331",
-  "file": "TeleVision-1.331.apk",
+  "versionCode": 451,
+  "versionName": "1.332",
+  "file": "TeleVision-1.332.apk",
   "notes": [
-    "Playback padding lined up. Amlogic note is back. General is unchanged."
+    "Playback matches 1.316 again: no video decoder on a TV box, Amlogic fix only on Amlogic, passthrough only on other boxes."
   ]
 }
