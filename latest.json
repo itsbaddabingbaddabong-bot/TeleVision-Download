@@ -1,8 +1,8 @@
 {
-  "versionCode": 468,
-  "versionName": "1.349",
-  "file": "TeleVision-1.349.apk",
+  "versionCode": 469,
+  "versionName": "1.350",
+  "file": "TeleVision-1.350.apk",
   "notes": [
-    "On the processed playlist screen, Done is selected. The keyboard stays closed unless you press OK on the name."
+    "On Xtream Codes, Right from the username, password, or ticks moves to Next or Back. The keyboard stays closed until you press OK on a box."
   ]
 }
