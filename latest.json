@@ -1,8 +1,8 @@
 {
-  "versionCode": 456,
-  "versionName": "1.337",
-  "file": "TeleVision-1.337.apk",
+  "versionCode": 457,
+  "versionName": "1.338",
+  "file": "TeleVision-1.338.apk",
   "notes": [
-    "My list opens on My TV programs. Left and right move the tabs. Back leaves the page."
+    "Field labels such as Username are white on every screen."
   ]
 }
