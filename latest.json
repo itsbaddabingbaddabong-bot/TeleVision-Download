@@ -1,8 +1,8 @@
 {
-  "versionCode": 492,
-  "versionName": "1.373",
-  "file": "TeleVision-1.373.apk",
+  "versionCode": 493,
+  "versionName": "1.374",
+  "file": "TeleVision-1.374.apk",
   "notes": [
-    "Opening a reminder or TV channel from My list lands on that channel in the guide, and left and right work again."
+    "Settings sits lower so the highlight has the same gap underneath as it does on the left and right."
   ]
 }
