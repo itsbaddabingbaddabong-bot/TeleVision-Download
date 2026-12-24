@@ -1,8 +1,8 @@
 {
-  "versionCode": 459,
-  "versionName": "1.340",
-  "file": "TeleVision-1.340.apk",
+  "versionCode": 460,
+  "versionName": "1.341",
+  "file": "TeleVision-1.341.apk",
   "notes": [
-    "Settings opens on the option that is already chosen, and Down lands on that one first."
+    "The small picture only shows on the TV guide. It is off My list, Search, Recordings and Settings."
   ]
 }
