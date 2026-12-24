@@ -1,8 +1,8 @@
 {
-  "versionCode": 466,
-  "versionName": "1.347",
-  "file": "TeleVision-1.347.apk",
+  "versionCode": 467,
+  "versionName": "1.348",
+  "file": "TeleVision-1.348.apk",
   "notes": [
-    "The app opens again. It no longer loads the whole guide into memory on startup."
+    "Guide loading is back as it was. Fullscreen live picture is no longer covered."
   ]
 }
