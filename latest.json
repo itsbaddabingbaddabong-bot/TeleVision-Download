@@ -1,8 +1,8 @@
 {
-  "versionCode": 464,
-  "versionName": "1.345",
-  "file": "TeleVision-1.345.apk",
+  "versionCode": 465,
+  "versionName": "1.346",
+  "file": "TeleVision-1.346.apk",
   "notes": [
-    "Fullscreen live picture is no longer covered by a black layer."
+    "App opens on the guide again. The full EPG is no longer built on the UI thread at startup."
   ]
 }
