@@ -1,8 +1,8 @@
 {
-  "versionCode": 493,
-  "versionName": "1.374",
-  "file": "TeleVision-1.374.apk",
+  "versionCode": 494,
+  "versionName": "1.375",
+  "file": "TeleVision-1.375.apk",
   "notes": [
-    "Settings sits lower so the highlight has the same gap underneath as it does on the left and right."
+    "The category highlight stays on the open category until you move it."
   ]
 }
