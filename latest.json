@@ -1,8 +1,8 @@
 {
-  "versionCode": 470,
-  "versionName": "1.351",
-  "file": "TeleVision-1.351.apk",
+  "versionCode": 471,
+  "versionName": "1.352",
+  "file": "TeleVision-1.352.apk",
   "notes": [
-    "Leaving Settings stays on Settings. Search no longer flashes."
+    "Opening Settings no longer folds the playlist."
   ]
 }
