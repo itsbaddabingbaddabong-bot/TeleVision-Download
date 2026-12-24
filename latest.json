@@ -1,8 +1,8 @@
 {
-  "versionCode": 439,
-  "versionName": "1.320",
-  "file": "TeleVision-1.320.apk",
+  "versionCode": 440,
+  "versionName": "1.321",
+  "file": "TeleVision-1.321.apk",
   "notes": [
-    "Playlists load every channel again, and the guide keeps the full listings instead of stopping at midnight."
+    "Stops loading every channel on open, which was closing the app."
   ]
 }
