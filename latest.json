@@ -1,8 +1,8 @@
 {
-  "versionCode": 444,
-  "versionName": "1.325",
-  "file": "TeleVision-1.325.apk",
+  "versionCode": 445,
+  "versionName": "1.326",
+  "file": "TeleVision-1.326.apk",
   "notes": [
-    "Guide is saved like TiviMate: the full file goes into a database, and the screen only shows the open category."
+    "Every category shows again, and the guide can move while the full listings save."
   ]
 }
