@@ -1,8 +1,8 @@
 {
-  "versionCode": 457,
-  "versionName": "1.338",
-  "file": "TeleVision-1.338.apk",
+  "versionCode": 458,
+  "versionName": "1.339",
+  "file": "TeleVision-1.339.apk",
   "notes": [
-    "Field labels such as Username are white on every screen."
+    "The guide opens with the highlight on the first channel."
   ]
 }
