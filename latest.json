@@ -1,8 +1,8 @@
 {
-  "versionCode": 482,
-  "versionName": "1.363",
-  "file": "TeleVision-1.363.apk",
+  "versionCode": 483,
+  "versionName": "1.364",
+  "file": "TeleVision-1.364.apk",
   "notes": [
-    "The channel menu highlights only the row you are on. The others stay dark."
+    "Channel menu keeps the highlight on every row. Close is only on phones and tablets. Channel numbers and stars line up."
   ]
 }
