@@ -1,8 +1,8 @@
 {
-  "versionCode": 442,
-  "versionName": "1.323",
-  "file": "TeleVision-1.323.apk",
+  "versionCode": 444,
+  "versionName": "1.325",
+  "file": "TeleVision-1.325.apk",
   "notes": [
-    "Guide loading is back to the 1.314 version, which kept listings past 12:00."
+    "Guide is saved like TiviMate: the full file goes into a database, and the screen only shows the open category."
   ]
 }
