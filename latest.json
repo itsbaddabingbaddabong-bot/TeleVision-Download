@@ -1,8 +1,8 @@
 {
-  "versionCode": 486,
-  "versionName": "1.367",
-  "file": "TeleVision-1.367.apk",
+  "versionCode": 487,
+  "versionName": "1.368",
+  "file": "TeleVision-1.368.apk",
   "notes": [
-    "Channel number keeps a 3-digit slot and the star has its own slot so logos line up. Settings no longer stops playback. Long press opens the channel menu on release."
+    "Channel numbers start on the left. Spare room for the other digits and the star is on the right, so logos still line up."
   ]
 }
