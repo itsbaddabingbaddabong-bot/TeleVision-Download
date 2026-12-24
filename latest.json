@@ -1,8 +1,8 @@
 {
-  "versionCode": 445,
-  "versionName": "1.326",
-  "file": "TeleVision-1.326.apk",
+  "versionCode": 446,
+  "versionName": "1.327",
+  "file": "TeleVision-1.327.apk",
   "notes": [
-    "Every category shows again, and the guide can move while the full listings save."
+    "Guide now line, yellow name on the selected programme, scrolling titles, and the favourite star."
   ]
 }
