@@ -1,8 +1,8 @@
 {
-  "versionCode": 460,
-  "versionName": "1.341",
-  "file": "TeleVision-1.341.apk",
+  "versionCode": 461,
+  "versionName": "1.342",
+  "file": "TeleVision-1.342.apk",
   "notes": [
-    "The small picture only shows on the TV guide. It is off My list, Search, Recordings and Settings."
+    "The guide highlight opens on the programme that is on now, not the one that just finished."
   ]
 }
