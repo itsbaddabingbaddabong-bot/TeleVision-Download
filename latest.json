@@ -1,8 +1,8 @@
 {
-  "versionCode": 465,
-  "versionName": "1.346",
-  "file": "TeleVision-1.346.apk",
+  "versionCode": 466,
+  "versionName": "1.347",
+  "file": "TeleVision-1.347.apk",
   "notes": [
-    "App opens on the guide again. The full EPG is no longer built on the UI thread at startup."
+    "The app opens again. It no longer loads the whole guide into memory on startup."
   ]
 }
