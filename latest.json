@@ -1,8 +1,8 @@
 {
-  "versionCode": 455,
-  "versionName": "1.336",
-  "file": "TeleVision-1.336.apk",
+  "versionCode": 456,
+  "versionName": "1.337",
+  "file": "TeleVision-1.337.apk",
   "notes": [
-    "General and Playback rows line up. Playlists has its title. My list opens with the categories across the top."
+    "My list opens on My TV programs. Left and right move the tabs. Back leaves the page."
   ]
 }
