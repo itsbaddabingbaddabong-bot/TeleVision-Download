@@ -1,8 +1,8 @@
 {
-  "versionCode": 440,
-  "versionName": "1.321",
-  "file": "TeleVision-1.321.apk",
+  "versionCode": 441,
+  "versionName": "1.322",
+  "file": "TeleVision-1.322.apk",
   "notes": [
-    "Stops loading every channel on open, which was closing the app."
+    "The guide loads the full listings for the open category instead of stopping after a few hours."
   ]
 }
