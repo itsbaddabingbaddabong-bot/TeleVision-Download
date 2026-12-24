@@ -1,8 +1,8 @@
 {
-  "versionCode": 462,
-  "versionName": "1.343",
-  "file": "TeleVision-1.343.apk",
+  "versionCode": 463,
+  "versionName": "1.344",
+  "file": "TeleVision-1.344.apk",
   "notes": [
-    "OK and Right work on the programme the guide opens on. You no longer have to move down and back up first."
+    "Hold OK on a channel for the menu: Favorites, My list, Record to device or NAS, Custom recording, and Open in external player."
   ]
 }
