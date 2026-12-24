@@ -1,8 +1,8 @@
 {
-  "versionCode": 497,
-  "versionName": "1.378",
-  "file": "TeleVision-1.378.apk",
+  "versionCode": 498,
+  "versionName": "1.379",
+  "file": "TeleVision-1.379.apk",
   "notes": [
-    "On startup the highlight is on the first category. The playlist name is no longer highlighted."
+    "Left from the guide lands on the open category, not the playlist name. Search no longer flashes when opening the menu."
   ]
 }
