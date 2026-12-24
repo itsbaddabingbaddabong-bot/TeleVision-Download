@@ -1,8 +1,8 @@
 {
-  "versionCode": 483,
-  "versionName": "1.364",
-  "file": "TeleVision-1.364.apk",
+  "versionCode": 486,
+  "versionName": "1.367",
+  "file": "TeleVision-1.367.apk",
   "notes": [
-    "Channel menu keeps the highlight on every row. Close is only on phones and tablets. Channel numbers and stars line up."
+    "Channel number keeps a 3-digit slot and the star has its own slot so logos line up. Settings no longer stops playback. Long press opens the channel menu on release."
   ]
 }
