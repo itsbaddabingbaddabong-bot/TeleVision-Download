@@ -1,8 +1,8 @@
 {
-  "versionCode": 476,
-  "versionName": "1.357",
-  "file": "TeleVision-1.357.apk",
+  "versionCode": 477,
+  "versionName": "1.358",
+  "file": "TeleVision-1.358.apk",
   "notes": [
-    "Fullscreen keeps the same player and the same surface. The guide is hidden instead of painted over the picture."
+    "Fullscreen change removed. This is the last build that opened."
   ]
 }
