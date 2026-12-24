@@ -1,8 +1,8 @@
 {
-  "versionCode": 469,
-  "versionName": "1.350",
-  "file": "TeleVision-1.350.apk",
+  "versionCode": 470,
+  "versionName": "1.351",
+  "file": "TeleVision-1.351.apk",
   "notes": [
-    "On Xtream Codes, Right from the username, password, or ticks moves to Next or Back. The keyboard stays closed until you press OK on a box."
+    "Leaving Settings stays on Settings. Search no longer flashes."
   ]
 }
