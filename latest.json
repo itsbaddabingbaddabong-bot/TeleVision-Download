@@ -1,8 +1,8 @@
 {
-  "versionCode": 478,
-  "versionName": "1.359",
-  "file": "TeleVision-1.359.apk",
+  "versionCode": 479,
+  "versionName": "1.360",
+  "file": "TeleVision-1.360.apk",
   "notes": [
-    "Preview stays on the same surface. Fullscreen uses the old player view on the same player."
+    "Fullscreen picture is drawn in front of the black page. Preview is unchanged."
   ]
 }
