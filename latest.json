@@ -1,8 +1,8 @@
 {
-  "versionCode": 491,
-  "versionName": "1.372",
-  "file": "TeleVision-1.372.apk",
+  "versionCode": 492,
+  "versionName": "1.373",
+  "file": "TeleVision-1.373.apk",
   "notes": [
-    "Hold a programme that has not started and Remind sits between My list and Record. It is saved under My reminders."
+    "Opening a reminder or TV channel from My list lands on that channel in the guide, and left and right work again."
   ]
 }
