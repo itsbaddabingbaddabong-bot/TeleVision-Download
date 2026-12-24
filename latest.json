@@ -1,8 +1,8 @@
 {
-  "versionCode": 448,
-  "versionName": "1.329",
-  "file": "TeleVision-1.329.apk",
+  "versionCode": 450,
+  "versionName": "1.331",
+  "file": "TeleVision-1.331.apk",
   "notes": [
-    "My list opens like Settings again, starting on My TV programs."
+    "Playback padding lined up. Amlogic note is back. General is unchanged."
   ]
 }
