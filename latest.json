@@ -1,8 +1,8 @@
 {
-  "versionCode": 496,
-  "versionName": "1.377",
-  "file": "TeleVision-1.377.apk",
+  "versionCode": 497,
+  "versionName": "1.378",
+  "file": "TeleVision-1.378.apk",
   "notes": [
-    "On startup the highlight sits on the first category, not the playlist name."
+    "On startup the highlight is on the first category. The playlist name is no longer highlighted."
   ]
 }
