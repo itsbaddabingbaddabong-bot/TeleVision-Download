@@ -1,8 +1,8 @@
 {
-  "versionCode": 489,
-  "versionName": "1.370",
-  "file": "TeleVision-1.370.apk",
+  "versionCode": 490,
+  "versionName": "1.371",
+  "file": "TeleVision-1.371.apk",
   "notes": [
-    "No information on the guide now stays with the time as you move along."
+    "Guide up and down stays on the programme that is on, instead of the earlier one in the same column."
   ]
 }
