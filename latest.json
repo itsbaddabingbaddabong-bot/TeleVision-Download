@@ -1,8 +1,8 @@
 {
-  "versionCode": 481,
-  "versionName": "1.362",
-  "file": "TeleVision-1.362.apk",
+  "versionCode": 482,
+  "versionName": "1.363",
+  "file": "TeleVision-1.363.apk",
   "notes": [
-    "Fullscreen starts playing on its own. You should not need to open the controls and press play."
+    "The channel menu highlights only the row you are on. The others stay dark."
   ]
 }
