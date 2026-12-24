@@ -1,8 +1,8 @@
 {
-  "versionCode": 453,
-  "versionName": "1.334",
-  "file": "TeleVision-1.334.apk",
+  "versionCode": 455,
+  "versionName": "1.336",
+  "file": "TeleVision-1.336.apk",
   "notes": [
-    "Playback stays as it is, except a TV box hides the video decoder, Amlogic only shows the Amlogic fix, and other boxes keep audio passthrough."
+    "General and Playback rows line up. Playlists has its title. My list opens with the categories across the top."
   ]
 }
