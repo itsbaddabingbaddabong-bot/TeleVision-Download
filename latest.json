@@ -1,8 +1,8 @@
 {
-  "versionCode": 488,
-  "versionName": "1.369",
-  "file": "TeleVision-1.369.apk",
+  "versionCode": 489,
+  "versionName": "1.370",
+  "file": "TeleVision-1.370.apk",
   "notes": [
-    "One spare digit now sits in front of the channel number. The other stays after it, then the star."
+    "No information on the guide now stays with the time as you move along."
   ]
 }
