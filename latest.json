@@ -1,9 +1,8 @@
 {
-  "versionCode": 556,
-  "versionName": "1.433",
-  "file": "TeleVision-1.433.apk",
+  "versionCode": 557,
+  "versionName": "1.384",
+  "file": "TeleVision-1.384.apk",
   "notes": [
-    "Android 14 box: the window is translucent when it is created, not afterwards.",
-    "Movies and series still resume from the saved position."
+    "1.384 is back."
   ]
 }
