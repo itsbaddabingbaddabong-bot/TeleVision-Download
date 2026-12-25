@@ -1,8 +1,8 @@
 {
-  "versionCode": 519,
-  "versionName": "1.396",
-  "file": "TeleVision-1.396.apk",
+  "versionCode": 520,
+  "versionName": "1.397",
+  "file": "TeleVision-1.397.apk",
   "notes": [
-    "Fixes the phone crash on open from 1.395."
+    "Removes the code that stopped the app opening."
   ]
 }
