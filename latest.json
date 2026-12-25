@@ -1,8 +1,9 @@
 {
-  "versionCode": 562,
-  "versionName": "1.388",
-  "file": "TeleVision-1.388.apk",
+  "versionCode": 563,
+  "versionName": "1.389",
+  "file": "TeleVision-1.389.apk",
   "notes": [
-    "1.388. This file stays as it is."
+    "Empty screen: OK opens Add Playlists. Right opens Settings.",
+    "1.388 is still here and was not changed."
   ]
 }
