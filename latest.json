@@ -1,8 +1,8 @@
 {
-  "versionCode": 518,
-  "versionName": "1.395",
-  "file": "TeleVision-1.395.apk",
+  "versionCode": 519,
+  "versionName": "1.396",
+  "file": "TeleVision-1.396.apk",
   "notes": [
-    "Resume keeps seeking to the saved place if the stream drops back to the start."
+    "Fixes the phone crash on open from 1.395."
   ]
 }
