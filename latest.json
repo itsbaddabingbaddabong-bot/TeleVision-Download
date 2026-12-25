@@ -1,8 +1,8 @@
 {
-  "versionCode": 530,
-  "versionName": "1.407",
-  "file": "TeleVision-1.407.apk",
+  "versionCode": 532,
+  "versionName": "1.409",
+  "file": "TeleVision-1.409.apk",
   "notes": [
-    "Resume shows the stored time. The jump waits until the film is playing, and it is not restarted every half second."
+    "Resume now uses the same saved clock as the button. Open-source players store the player position and seek when the film's timeline loads. The button should show a time, for example Resume 1:05:03. Watch or skip on this build first, then leave and press Resume."
   ]
 }
