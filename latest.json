@@ -1,9 +1,9 @@
 {
-  "versionCode": 555,
-  "versionName": "1.432",
-  "file": "TeleVision-1.432.apk",
+  "versionCode": 556,
+  "versionName": "1.433",
+  "file": "TeleVision-1.433.apk",
   "notes": [
-    "Android 14 box picture is back to the 1.388 method: see-through window, surface behind the screen, clear plate.",
+    "Android 14 box: the window is translucent when it is created, not afterwards.",
     "Movies and series still resume from the saved position."
   ]
 }
