@@ -1,9 +1,9 @@
 {
-  "versionCode": 562,
-  "versionName": "1.388",
-  "file": "TeleVision-1.388.apk",
+  "versionCode": 563,
+  "versionName": "1.409",
+  "file": "TeleVision-1.409.apk",
   "notes": [
-    "The morning build that was playing.",
-    "Install this over the one on the box. Do not uninstall first."
+    "Resume for movies and series.",
+    "Same player as this morning. Install over the top. Do not uninstall."
   ]
 }
