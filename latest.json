@@ -1,8 +1,11 @@
 {
-  "versionCode": 493,
-  "versionName": "1.374",
-  "file": "TeleVision-1.374.apk",
+  "versionCode": 503,
+  "versionName": "1.383",
+  "file": "TeleVision-1.383.apk",
   "notes": [
-    "This is build 1.374."
+    "1.374 with the playlist and guide save fixed.",
+    "Nothing is deleted on open, and the guide is kept for 24 hours.",
+    "A new playlist or guide stays beside the old one and swaps only when the download is finished.",
+    "Add playlist, Update all playlists, and Update on app start still fetch the guide as well."
   ]
 }
