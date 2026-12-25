@@ -1,8 +1,8 @@
 {
-  "versionCode": 533,
-  "versionName": "1.410",
-  "file": "TeleVision-1.410.apk",
+  "versionCode": 534,
+  "versionName": "1.411",
+  "file": "TeleVision-1.411.apk",
   "notes": [
-    "1.409 closed on open. That crash is fixed. The app should open again."
+    "Same app as 1.407, which opened. The 1.409 and 1.410 resume changes that closed the app on launch are removed."
   ]
 }
