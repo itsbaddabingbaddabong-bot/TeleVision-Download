@@ -1,8 +1,9 @@
 {
-  "versionCode": 551,
-  "versionName": "1.428",
-  "file": "TeleVision-1.428.apk",
+  "versionCode": 552,
+  "versionName": "1.429",
+  "file": "TeleVision-1.429.apk",
   "notes": [
-    "Android TV box: fullscreen picture is punched through behind the controls again. Phone playback is unchanged."
+    "Android 14 box: live, movies and series use the 1.388 picture window again.",
+    "Movies and series still resume from the saved position."
   ]
 }
