@@ -1,9 +1,8 @@
 {
-  "versionCode": 515,
-  "versionName": "1.392",
-  "file": "TeleVision-1.392.apk",
+  "versionCode": 516,
+  "versionName": "1.393",
+  "file": "TeleVision-1.393.apk",
   "notes": [
-    "1.391 would not open. This one does.",
-    "Resume and Play from beginning stay beside the old buttons."
+    "Resume stores the place you stopped even when the film length is unknown, then seeks there."
   ]
 }
