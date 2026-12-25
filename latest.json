@@ -1,9 +1,9 @@
 {
-  "versionCode": 545,
-  "versionName": "1.422",
-  "file": "TeleVision-1.422.apk",
+  "versionCode": 547,
+  "versionName": "1.423",
+  "file": "TeleVision-1.423.apk",
   "notes": [
-    "Phone fullscreen no longer paints a black plate over the live picture.",
-    "Controls stay inside the screen cutout and sit in the centre."
+    "On a phone the programme info sits in the middle and the play controls sit at the bottom.",
+    "The TV box keeps the controls in the centre."
   ]
 }
