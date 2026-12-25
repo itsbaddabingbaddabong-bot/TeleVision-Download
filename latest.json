@@ -1,8 +1,9 @@
 {
-  "versionCode": 559,
+  "versionCode": 504,
   "versionName": "1.384",
   "file": "TeleVision-1.384.apk",
   "notes": [
-    "The 1.384 file from GitHub. Not a rebuild."
+    "Fullscreen picture is now under the OK controls, in the same page.",
+    "The guide is unchanged."
   ]
 }
