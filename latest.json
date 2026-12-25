@@ -1,9 +1,9 @@
 {
-  "versionCode": 554,
-  "versionName": "1.431",
-  "file": "TeleVision-1.431.apk",
+  "versionCode": 555,
+  "versionName": "1.432",
+  "file": "TeleVision-1.432.apk",
   "notes": [
-    "Android 14 box: playback starts again. The picture window is opened when the app starts, and the player is not restarted while it is buffering.",
+    "Android 14 box picture is back to the 1.388 method: see-through window, surface behind the screen, clear plate.",
     "Movies and series still resume from the saved position."
   ]
 }
