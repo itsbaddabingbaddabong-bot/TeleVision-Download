@@ -1,8 +1,8 @@
 {
-  "versionCode": 547,
-  "versionName": "1.424",
-  "file": "TeleVision-1.424.apk",
+  "versionCode": 548,
+  "versionName": "1.425",
+  "file": "TeleVision-1.425.apk",
   "notes": [
-    "Live controls match 1.388: programme info and the buttons sit together at the bottom."
+    "Movie and series play buttons sit at the bottom with the title and progress, same as live."
   ]
 }
