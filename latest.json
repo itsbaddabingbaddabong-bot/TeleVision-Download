@@ -1,8 +1,10 @@
 {
-  "versionCode": 493,
-  "versionName": "1.383",
-  "file": "TeleVision-1.383.apk",
+  "versionCode": 507,
+  "versionName": "1.385",
+  "file": "TeleVision-1.385.apk",
   "notes": [
-    "You are up to date."
+    "Fullscreen controls sit on the picture.",
+    "The guide is unchanged.",
+    "About now says 1.385."
   ]
 }
