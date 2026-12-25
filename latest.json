@@ -1,8 +1,8 @@
 {
-  "versionCode": 525,
-  "versionName": "1.402",
-  "file": "TeleVision-1.402.apk",
+  "versionCode": 526,
+  "versionName": "1.403",
+  "file": "TeleVision-1.403.apk",
   "notes": [
-    "Resume shows again after a film is opened. A later watch still replaces that with the real place."
+    "Resume now waits until the film is seekable, then jumps. The place is saved from the player every few seconds."
   ]
 }
