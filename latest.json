@@ -1,8 +1,8 @@
 {
-  "versionCode": 521,
-  "versionName": "1.398",
-  "file": "TeleVision-1.398.apk",
+  "versionCode": 522,
+  "versionName": "1.399",
+  "file": "TeleVision-1.399.apk",
   "notes": [
-    "Resume keeps seeking to the saved place until the film is actually there."
+    "Resume was being wiped because a stalled film was treated as live TV and sent back to the start."
   ]
 }
