@@ -1,9 +1,9 @@
 {
-  "versionCode": 544,
-  "versionName": "1.421",
-  "file": "TeleVision-1.421.apk",
+  "versionCode": 545,
+  "versionName": "1.422",
+  "file": "TeleVision-1.422.apk",
   "notes": [
-    "TV window is translucent from the start, so fullscreen is the picture and not a black plate.",
-    "The screen is scaled to the panel so the clock is not cut off and the buttons sit in the centre."
+    "Phone fullscreen no longer paints a black plate over the live picture.",
+    "Controls stay inside the screen cutout and sit in the centre."
   ]
 }
