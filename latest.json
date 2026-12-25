@@ -1,8 +1,9 @@
 {
-  "versionCode": 561,
-  "versionName": "1.434",
-  "file": "TeleVision-1.434.apk",
+  "versionCode": 511,
+  "versionName": "1.388",
+  "file": "TeleVision-1.388.apk",
   "notes": [
-    "The first screen now takes the remote. Left and right move between Add Playlists and Settings. OK opens the blue one."
+    "This is the morning build that was playing.",
+    "Install this file over the one on the box. Do not uninstall first."
   ]
 }
