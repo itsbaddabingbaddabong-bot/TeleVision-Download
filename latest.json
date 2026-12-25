@@ -1,8 +1,8 @@
 {
-  "versionCode": 538,
-  "versionName": "1.415",
-  "file": "TeleVision-1.415.apk",
+  "versionCode": 539,
+  "versionName": "1.416",
+  "file": "TeleVision-1.416.apk",
   "notes": [
-    "The home player now saves the film and seeks back to it. Resume shows the time. The side menu is hidden while playing so the controls sit in the middle."
+    "Film controls are drawn on the video, centered on the picture."
   ]
 }
