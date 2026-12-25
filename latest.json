@@ -1,9 +1,9 @@
 {
-  "versionCode": 511,
-  "versionName": "1.388",
-  "file": "TeleVision-1.388.apk",
+  "versionCode": 512,
+  "versionName": "1.389",
+  "file": "TeleVision-1.389.apk",
   "notes": [
-    "Controls open in the normal screen, not a second window.",
-    "The picture sits behind the controls. About says TeleVision 1.388."
+    "Movie posters draw again.",
+    "Full screen picture and controls are unchanged."
   ]
 }
