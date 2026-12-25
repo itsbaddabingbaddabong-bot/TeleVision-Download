@@ -1,8 +1,8 @@
 {
-  "versionCode": 537,
-  "versionName": "1.414",
-  "file": "TeleVision-1.414.apk",
+  "versionCode": 538,
+  "versionName": "1.415",
+  "file": "TeleVision-1.415.apk",
   "notes": [
-    "Compiled from source. Films save their place even when the length is unknown, and playback seeks again once the film is ready. This is the older app, not another patch of 1.411."
+    "The home player now saves the film and seeks back to it. Resume shows the time. The side menu is hidden while playing so the controls sit in the middle."
   ]
 }
