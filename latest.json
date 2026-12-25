@@ -1,8 +1,8 @@
 {
-  "versionCode": 528,
-  "versionName": "1.405",
-  "file": "TeleVision-1.405.apk",
+  "versionCode": 529,
+  "versionName": "1.406",
+  "file": "TeleVision-1.406.apk",
   "notes": [
-    "The on-screen clock is saved on its own, and Resume keeps seeking the same way skip does until the film stays there."
+    "The clock time is stored from the player itself. Resume keeps seeking until the film stays there."
   ]
 }
