@@ -1,9 +1,9 @@
 {
-  "versionCode": 508,
-  "versionName": "1.383",
-  "file": "TeleVision-1.383.apk",
+  "versionCode": 509,
+  "versionName": "1.386",
+  "file": "TeleVision-1.386.apk",
   "notes": [
-    "Working picture restored.",
-    "The black fullscreen change has been removed."
+    "Live controls draw on top of the picture and close when you leave fullscreen.",
+    "Picture is the same as 1.383. About says TeleVision 1.386."
   ]
 }
