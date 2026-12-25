@@ -1,8 +1,9 @@
 {
-  "versionCode": 543,
-  "versionName": "1.420",
-  "file": "TeleVision-1.420.apk",
+  "versionCode": 544,
+  "versionName": "1.421",
+  "file": "TeleVision-1.421.apk",
   "notes": [
-    "Live controls are drawn on the picture, not in a second window. Play buttons sit in the middle. The black plate over fullscreen is gone."
+    "TV window is translucent from the start, so fullscreen is the picture and not a black plate.",
+    "The screen is scaled to the panel so the clock is not cut off and the buttons sit in the centre."
   ]
 }
