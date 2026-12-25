@@ -1,8 +1,8 @@
 {
-  "versionCode": 520,
-  "versionName": "1.397",
-  "file": "TeleVision-1.397.apk",
+  "versionCode": 521,
+  "versionName": "1.398",
+  "file": "TeleVision-1.398.apk",
   "notes": [
-    "Removes the code that stopped the app opening."
+    "Resume keeps seeking to the saved place until the film is actually there."
   ]
 }
