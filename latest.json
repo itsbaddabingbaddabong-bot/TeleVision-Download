@@ -1,9 +1,9 @@
 {
-  "versionCode": 509,
-  "versionName": "1.386",
-  "file": "TeleVision-1.386.apk",
+  "versionCode": 510,
+  "versionName": "1.387",
+  "file": "TeleVision-1.387.apk",
   "notes": [
-    "Live controls draw on top of the picture and close when you leave fullscreen.",
-    "Picture is the same as 1.383. About says TeleVision 1.386."
+    "Live controls should open without closing the app.",
+    "Picture is unchanged. Guide data is kept for 24 hours."
   ]
 }
