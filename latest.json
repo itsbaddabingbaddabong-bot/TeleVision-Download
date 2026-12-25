@@ -1,8 +1,8 @@
 {
-  "versionCode": 532,
-  "versionName": "1.409",
-  "file": "TeleVision-1.409.apk",
+  "versionCode": 533,
+  "versionName": "1.410",
+  "file": "TeleVision-1.410.apk",
   "notes": [
-    "Resume now uses the same saved clock as the button. Open-source players store the player position and seek when the film's timeline loads. The button should show a time, for example Resume 1:05:03. Watch or skip on this build first, then leave and press Resume."
+    "1.409 closed on open. That crash is fixed. The app should open again."
   ]
 }
