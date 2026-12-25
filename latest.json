@@ -1,8 +1,8 @@
 {
-  "versionCode": 550,
-  "versionName": "1.427",
-  "file": "TeleVision-1.427.apk",
+  "versionCode": 551,
+  "versionName": "1.428",
+  "file": "TeleVision-1.428.apk",
   "notes": [
-    "The long-press menu only opens on a live channel, not on a movie or series."
+    "Android TV box: fullscreen picture is punched through behind the controls again. Phone playback is unchanged."
   ]
 }
