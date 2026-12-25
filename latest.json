@@ -1,9 +1,9 @@
 {
-  "versionCode": 513,
-  "versionName": "1.390",
-  "file": "TeleVision-1.390.apk",
+  "versionCode": 514,
+  "versionName": "1.391",
+  "file": "TeleVision-1.391.apk",
   "notes": [
-    "Movies and episodes offer Resume or Play from beginning.",
-    "Resume goes back to the saved place."
+    "If a film has been watched, Play becomes Resume, with Play from beginning beside it.",
+    "The old buttons stay in the middle. Remove from history is on the right."
   ]
 }
