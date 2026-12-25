@@ -1,8 +1,8 @@
 {
-  "versionCode": 524,
-  "versionName": "1.401",
-  "file": "TeleVision-1.401.apk",
+  "versionCode": 525,
+  "versionName": "1.402",
+  "file": "TeleVision-1.402.apk",
   "notes": [
-    "Resume keeps seeking until the film is actually playing at the saved place, and a stall no longer sends it back to the start."
+    "Resume shows again after a film is opened. A later watch still replaces that with the real place."
   ]
 }
