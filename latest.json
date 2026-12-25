@@ -1,8 +1,8 @@
 {
-  "versionCode": 523,
-  "versionName": "1.400",
-  "file": "TeleVision-1.400.apk",
+  "versionCode": 524,
+  "versionName": "1.401",
+  "file": "TeleVision-1.401.apk",
   "notes": [
-    "Resume now stores the real place. The old save was only 8 seconds, which looked like the start."
+    "Resume keeps seeking until the film is actually playing at the saved place, and a stall no longer sends it back to the start."
   ]
 }
