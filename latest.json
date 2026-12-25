@@ -1,8 +1,8 @@
 {
-  "versionCode": 535,
-  "versionName": "1.412",
-  "file": "TeleVision-1.412.apk",
+  "versionCode": 536,
+  "versionName": "1.413",
+  "file": "TeleVision-1.413.apk",
   "notes": [
-    "Resume no longer jumps back to the start. The saved time is written properly."
+    "Save the clock against the film that is actually playing. The progress loop was dead, so 1.412 stored nothing on that film."
   ]
 }
