@@ -1,11 +1,10 @@
 {
-  "versionCode": 503,
-  "versionName": "1.383",
-  "file": "TeleVision-1.383.apk",
+  "versionCode": 504,
+  "versionName": "1.384",
+  "file": "TeleVision-1.384.apk",
   "notes": [
-    "1.374 with the playlist and guide save fixed.",
-    "Nothing is deleted on open, and the guide is kept for 24 hours.",
-    "A new playlist or guide stays beside the old one and swaps only when the download is finished.",
-    "Add playlist, Update all playlists, and Update on app start still fetch the guide as well."
+    "Fullscreen picture is now under the OK controls, in the same page.",
+    "The guide is unchanged.",
+    "1.383 is kept. If this does not work, say so and it will be put back."
   ]
 }
