@@ -1,8 +1,8 @@
 {
-  "versionCode": 534,
-  "versionName": "1.411",
-  "file": "TeleVision-1.411.apk",
+  "versionCode": 535,
+  "versionName": "1.412",
+  "file": "TeleVision-1.412.apk",
   "notes": [
-    "Same app as 1.407, which opened. The 1.409 and 1.410 resume changes that closed the app on launch are removed."
+    "Resume no longer jumps back to the start. The saved time is written properly."
   ]
 }
