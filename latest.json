@@ -1,8 +1,8 @@
 {
-  "versionCode": 529,
-  "versionName": "1.406",
-  "file": "TeleVision-1.406.apk",
+  "versionCode": 530,
+  "versionName": "1.407",
+  "file": "TeleVision-1.407.apk",
   "notes": [
-    "The clock time is stored from the player itself. Resume keeps seeking until the film stays there."
+    "Resume shows the stored time. The jump waits until the film is playing, and it is not restarted every half second."
   ]
 }
