@@ -1,8 +1,8 @@
 {
-  "versionCode": 522,
-  "versionName": "1.399",
-  "file": "TeleVision-1.399.apk",
+  "versionCode": 523,
+  "versionName": "1.400",
+  "file": "TeleVision-1.400.apk",
   "notes": [
-    "Resume was being wiped because a stalled film was treated as live TV and sent back to the start."
+    "Resume now stores the real place. The old save was only 8 seconds, which looked like the start."
   ]
 }
