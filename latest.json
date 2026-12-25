@@ -1,8 +1,8 @@
 {
-  "versionCode": 549,
-  "versionName": "1.426",
-  "file": "TeleVision-1.426.apk",
+  "versionCode": 550,
+  "versionName": "1.427",
+  "file": "TeleVision-1.427.apk",
   "notes": [
-    "Movie and series posters keep a 2:3 frame and show the whole picture."
+    "The long-press menu only opens on a live channel, not on a movie or series."
   ]
 }
