@@ -1,9 +1,8 @@
 {
-  "versionCode": 546,
-  "versionName": "1.423",
-  "file": "TeleVision-1.423.apk",
+  "versionCode": 547,
+  "versionName": "1.424",
+  "file": "TeleVision-1.424.apk",
   "notes": [
-    "On a phone the programme info sits in the middle and the play controls sit at the bottom.",
-    "The TV box keeps the controls in the centre."
+    "Live controls match 1.388: programme info and the buttons sit together at the bottom."
   ]
 }
