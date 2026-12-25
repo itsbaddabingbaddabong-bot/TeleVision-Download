@@ -1,8 +1,8 @@
 {
-  "versionCode": 516,
-  "versionName": "1.393",
-  "file": "TeleVision-1.393.apk",
+  "versionCode": 517,
+  "versionName": "1.394",
+  "file": "TeleVision-1.394.apk",
   "notes": [
-    "Resume stores the place you stopped even when the film length is unknown, then seeks there."
+    "The stopped position is written before the player or the app closes."
   ]
 }
