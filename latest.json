@@ -1,10 +1,8 @@
 {
-  "versionCode": 504,
-  "versionName": "1.384",
-  "file": "TeleVision-1.384.apk",
+  "versionCode": 561,
+  "versionName": "1.434",
+  "file": "TeleVision-1.434.apk",
   "notes": [
-    "Fullscreen picture is now under the OK controls, in the same page.",
-    "The guide is unchanged.",
-    "1.383 is kept. If this does not work, say so and it will be put back."
+    "The first screen now takes the remote. Left and right move between Add Playlists and Settings. OK opens the blue one."
   ]
 }
