@@ -1,9 +1,9 @@
 {
-  "versionCode": 552,
-  "versionName": "1.429",
-  "file": "TeleVision-1.429.apk",
+  "versionCode": 553,
+  "versionName": "1.430",
+  "file": "TeleVision-1.430.apk",
   "notes": [
-    "Android 14 box: live, movies and series use the 1.388 picture window again.",
+    "Android 14 box: the picture window is opened before the app starts, and playback is no longer restarted while it is trying to begin.",
     "Movies and series still resume from the saved position."
   ]
 }
