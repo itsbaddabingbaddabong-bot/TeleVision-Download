@@ -1,9 +1,9 @@
 {
-  "versionCode": 512,
-  "versionName": "1.389",
-  "file": "TeleVision-1.389.apk",
+  "versionCode": 513,
+  "versionName": "1.390",
+  "file": "TeleVision-1.390.apk",
   "notes": [
-    "Movie posters draw again.",
-    "Full screen picture and controls are unchanged."
+    "Movies and episodes offer Resume or Play from beginning.",
+    "Resume goes back to the saved place."
   ]
 }
