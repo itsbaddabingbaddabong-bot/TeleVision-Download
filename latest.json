@@ -1,8 +1,9 @@
 {
-  "versionCode": 505,
+  "versionCode": 506,
   "versionName": "1.383",
   "file": "TeleVision-1.383.apk",
   "notes": [
-    "Back to 1.383. The fullscreen change has been removed."
+    "Back to 1.383.",
+    "The update button will not keep offering this same version."
   ]
 }
