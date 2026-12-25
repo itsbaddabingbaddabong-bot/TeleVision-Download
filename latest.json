@@ -1,8 +1,8 @@
 {
-  "versionCode": 536,
-  "versionName": "1.413",
-  "file": "TeleVision-1.413.apk",
+  "versionCode": 537,
+  "versionName": "1.414",
+  "file": "TeleVision-1.414.apk",
   "notes": [
-    "Save the clock against the film that is actually playing. The progress loop was dead, so 1.412 stored nothing on that film."
+    "Compiled from source. Films save their place even when the length is unknown, and playback seeks again once the film is ready. This is the older app, not another patch of 1.411."
   ]
 }
