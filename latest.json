@@ -1,8 +1,8 @@
 {
-  "versionCode": 588,
-  "versionName": "1.459",
-  "file": "TeleVision-1.459.apk",
+  "versionCode": 589,
+  "versionName": "1.460",
+  "file": "TeleVision-1.460.apk",
   "notes": [
-    "Guide date sits level with the times and includes the real time. Time marks no longer repeat the day."
+    "Opening an empty Favorites list stays on the guide instead of the empty source page."
   ]
 }
