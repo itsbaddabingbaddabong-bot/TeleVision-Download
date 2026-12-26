@@ -1,8 +1,8 @@
 {
-  "versionCode": 599,
-  "versionName": "1.470",
-  "file": "TeleVision-1.470.apk",
+  "versionCode": 600,
+  "versionName": "1.471",
+  "file": "TeleVision-1.471.apk",
   "notes": [
-    "Remove from history hides after it is used, and comes back only when Resume is there again."
+    "On a film or series, the picture, sound, delay and sleep buttons on the second row now do something."
   ]
 }
