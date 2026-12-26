@@ -1,9 +1,8 @@
 {
-  "versionCode": 563,
-  "versionName": "1.389",
-  "file": "TeleVision-1.389.apk",
+  "versionCode": 564,
+  "versionName": "1.388",
+  "file": "TeleVision-1.388-player.apk",
   "notes": [
-    "Empty screen: OK opens Add Playlists. Right opens Settings.",
-    "1.388 is still here and was not changed."
+    "Working 1.388 player. Install over the broken one. Do not uninstall."
   ]
 }
