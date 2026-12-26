@@ -1,8 +1,8 @@
 {
-  "versionCode": 568,
-  "versionName": "1.439",
-  "file": "TeleVision-1.439.apk",
+  "versionCode": 569,
+  "versionName": "1.440",
+  "file": "TeleVision-1.440.apk",
   "notes": [
-    "A new playlist opens on its first category instead of sitting on the playlist name."
+    "Leaving a film returns to its title screen with Resume, not the category."
   ]
 }
