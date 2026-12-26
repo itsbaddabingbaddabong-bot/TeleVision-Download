@@ -1,8 +1,8 @@
 {
-  "versionCode": 576,
-  "versionName": "1.447",
-  "file": "TeleVision-1.447.apk",
+  "versionCode": 577,
+  "versionName": "1.448",
+  "file": "TeleVision-1.448.apk",
   "notes": [
-    "The keyboard stays down while a playlist is processing. It opens only when the name is clicked, with the cursor at the end."
+    "On the Xtream page, Back lines up under Next. The height is unchanged."
   ]
 }
