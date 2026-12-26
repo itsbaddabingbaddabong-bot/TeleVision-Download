@@ -1,8 +1,8 @@
 {
-  "versionCode": 578,
-  "versionName": "1.449",
-  "file": "TeleVision-1.449.apk",
+  "versionCode": 579,
+  "versionName": "1.450",
+  "file": "TeleVision-1.450.apk",
   "notes": [
-    "The playlist name lights up when you move left from Done. Back sits directly under Next and Done."
+    "Done keeps the highlight while a playlist is saved, and a spinner shows on the button."
   ]
 }
