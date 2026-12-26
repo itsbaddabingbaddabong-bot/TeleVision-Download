@@ -1,8 +1,8 @@
 {
-  "versionCode": 580,
-  "versionName": "1.451",
-  "file": "TeleVision-1.451.apk",
+  "versionCode": 583,
+  "versionName": "1.454",
+  "file": "TeleVision-1.454.apk",
   "notes": [
-    "Adding a playlist downloads that playlist's guide and shows it on the channels you open."
+    "Leaving the guide lands on the category you are watching, not Favorites."
   ]
 }
