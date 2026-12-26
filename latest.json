@@ -1,8 +1,8 @@
 {
-  "versionCode": 601,
-  "versionName": "1.472",
-  "file": "TeleVision-1.472.apk",
+  "versionCode": 602,
+  "versionName": "1.473",
+  "file": "TeleVision-1.473.apk",
   "notes": [
-    "Settings opened from a film or series returns to that film when you press Back."
+    "Film picture, sound, captions, display, delay and sleep open a list so you can choose."
   ]
 }
