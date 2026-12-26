@@ -1,8 +1,8 @@
 {
-  "versionCode": 579,
-  "versionName": "1.450",
-  "file": "TeleVision-1.450.apk",
+  "versionCode": 580,
+  "versionName": "1.451",
+  "file": "TeleVision-1.451.apk",
   "notes": [
-    "Done keeps the highlight while a playlist is saved, and a spinner shows on the button."
+    "Adding a playlist downloads that playlist's guide and shows it on the channels you open."
   ]
 }
