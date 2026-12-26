@@ -1,8 +1,8 @@
 {
-  "versionCode": 573,
-  "versionName": "1.444",
-  "file": "TeleVision-1.444.apk",
+  "versionCode": 574,
+  "versionName": "1.445",
+  "file": "TeleVision-1.445.apk",
   "notes": [
-    "Next and Back have room around them. The processed playlist page uses the same layout as Xtream Codes."
+    "On the processed playlist page, the counts now say TV channels, Movies, and Series."
   ]
 }
