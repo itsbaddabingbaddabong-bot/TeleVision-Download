@@ -1,8 +1,8 @@
 {
-  "versionCode": 604,
-  "versionName": "1.475",
-  "file": "TeleVision-1.475.apk",
+  "versionCode": 605,
+  "versionName": "1.476",
+  "file": "TeleVision-1.476.apk",
   "notes": [
-    "On a film page, swipe right goes back only above the button bar. The bar itself scrolls."
+    "On the phone, the mini TV is a bit bigger. The two-line programme description is hidden so the guide keeps its space. The box is unchanged."
   ]
 }
