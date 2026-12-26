@@ -1,8 +1,8 @@
 {
-  "versionCode": 594,
-  "versionName": "1.465",
-  "file": "TeleVision-1.465.apk",
+  "versionCode": 595,
+  "versionName": "1.466",
+  "file": "TeleVision-1.466.apk",
   "notes": [
-    "Search still waits for Enter. Results fill the screen, and they can be moved through and opened."
+    "Back from a film or series opened in search returns to the results."
   ]
 }
