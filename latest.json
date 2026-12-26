@@ -1,8 +1,8 @@
 {
-  "versionCode": 567,
-  "versionName": "1.438",
-  "file": "TeleVision-1.438.apk",
+  "versionCode": 568,
+  "versionName": "1.439",
+  "file": "TeleVision-1.439.apk",
   "notes": [
-    "On the box, AC3 starts on the software decoder. It does not wait for the stream to lock."
+    "A new playlist opens on its first category instead of sitting on the playlist name."
   ]
 }
