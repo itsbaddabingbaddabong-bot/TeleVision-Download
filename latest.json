@@ -1,8 +1,8 @@
 {
-  "versionCode": 585,
-  "versionName": "1.456",
-  "file": "TeleVision-1.456.apk",
+  "versionCode": 586,
+  "versionName": "1.457",
+  "file": "TeleVision-1.457.apk",
   "notes": [
-    "Update playlist shows the same spinning circle as Update all playlists. It also downloads that playlist's guide."
+    "Settings, Other, VOD has Autoplay next episode. When an episode ends, the next one starts after 10 seconds."
   ]
 }
