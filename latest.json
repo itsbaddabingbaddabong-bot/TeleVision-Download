@@ -1,8 +1,8 @@
 {
-  "versionCode": 570,
-  "versionName": "1.441",
-  "file": "TeleVision-1.441.apk",
+  "versionCode": 571,
+  "versionName": "1.442",
+  "file": "TeleVision-1.442.apk",
   "notes": [
-    "Leaving a film opens the full title screen, not the title beside the category list."
+    "A fresh install shows only Add Playlists, centred. Back and Cancel return there until a playlist is added. Glow is the starting skin."
   ]
 }
