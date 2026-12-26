@@ -1,8 +1,8 @@
 {
-  "versionCode": 600,
-  "versionName": "1.471",
-  "file": "TeleVision-1.471.apk",
+  "versionCode": 601,
+  "versionName": "1.472",
+  "file": "TeleVision-1.472.apk",
   "notes": [
-    "On a film or series, the picture, sound, delay and sleep buttons on the second row now do something."
+    "Settings opened from a film or series returns to that film when you press Back."
   ]
 }
