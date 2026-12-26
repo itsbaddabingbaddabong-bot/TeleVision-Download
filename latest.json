@@ -1,8 +1,8 @@
 {
-  "versionCode": 577,
-  "versionName": "1.448",
-  "file": "TeleVision-1.448.apk",
+  "versionCode": 578,
+  "versionName": "1.449",
+  "file": "TeleVision-1.449.apk",
   "notes": [
-    "On the Xtream page, Back lines up under Next. The height is unchanged."
+    "The playlist name lights up when you move left from Done. Back sits directly under Next and Done."
   ]
 }
