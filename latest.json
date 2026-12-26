@@ -1,8 +1,8 @@
 {
-  "versionCode": 566,
-  "versionName": "1.437",
-  "file": "TeleVision-1.437.apk",
+  "versionCode": 567,
+  "versionName": "1.438",
+  "file": "TeleVision-1.438.apk",
   "notes": [
-    "A stream that freezes on the box switches itself to the software decoder. The others stay on the chip."
+    "On the box, AC3 starts on the software decoder. It does not wait for the stream to lock."
   ]
 }
