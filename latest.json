@@ -1,8 +1,8 @@
 {
-  "versionCode": 597,
-  "versionName": "1.468",
-  "file": "TeleVision-1.468.apk",
+  "versionCode": 598,
+  "versionName": "1.469",
+  "file": "TeleVision-1.469.apk",
   "notes": [
-    "Search posters are the same size as the movie and series posters."
+    "Remove from history sits to the right of Download on a film or series."
   ]
 }
