@@ -1,8 +1,8 @@
 {
-  "versionCode": 603,
-  "versionName": "1.474",
-  "file": "TeleVision-1.474.apk",
+  "versionCode": 604,
+  "versionName": "1.475",
+  "file": "TeleVision-1.475.apk",
   "notes": [
-    "Phone and tablet film lists have a Close button at the bottom. The box is unchanged."
+    "On a film page, swipe right goes back only above the button bar. The bar itself scrolls."
   ]
 }
