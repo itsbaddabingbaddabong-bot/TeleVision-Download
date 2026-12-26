@@ -1,8 +1,8 @@
 {
-  "versionCode": 572,
-  "versionName": "1.443",
-  "file": "TeleVision-1.443.apk",
+  "versionCode": 573,
+  "versionName": "1.444",
+  "file": "TeleVision-1.444.apk",
   "notes": [
-    "A fresh install shows only Add Playlists, centred. Back and Cancel return there until a playlist is added. Glow is the starting skin."
+    "Next and Back have room around them. The processed playlist page uses the same layout as Xtream Codes."
   ]
 }
