@@ -1,8 +1,8 @@
 {
-  "versionCode": 581,
-  "versionName": "1.452",
-  "file": "TeleVision-1.452.apk",
+  "versionCode": 582,
+  "versionName": "1.453",
+  "file": "TeleVision-1.453.apk",
   "notes": [
-    "The small TV stays still while the playlist, menu, or Settings is open."
+    "The small TV lock is removed. The picture stays where it was before 1.452."
   ]
 }
