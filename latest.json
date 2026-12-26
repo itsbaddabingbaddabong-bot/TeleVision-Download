@@ -1,8 +1,8 @@
 {
-  "versionCode": 580,
-  "versionName": "1.451",
-  "file": "TeleVision-1.451.apk",
+  "versionCode": 581,
+  "versionName": "1.452",
+  "file": "TeleVision-1.452.apk",
   "notes": [
-    "Adding a playlist downloads that playlist's guide and shows it on the channels you open."
+    "The small TV stays still while the menu moves, then takes its new place in one step."
   ]
 }
