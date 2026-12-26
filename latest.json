@@ -1,8 +1,8 @@
 {
-  "versionCode": 589,
-  "versionName": "1.460",
-  "file": "TeleVision-1.460.apk",
+  "versionCode": 590,
+  "versionName": "1.461",
+  "file": "TeleVision-1.461.apk",
   "notes": [
-    "Opening an empty Favorites list stays on the guide instead of the empty source page."
+    "Removed the square shadow behind From NAS drive on My downloads."
   ]
 }
