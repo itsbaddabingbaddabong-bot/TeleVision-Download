@@ -1,8 +1,8 @@
 {
-  "versionCode": 591,
-  "versionName": "1.462",
-  "file": "TeleVision-1.462.apk",
+  "versionCode": 593,
+  "versionName": "1.464",
+  "file": "TeleVision-1.464.apk",
   "notes": [
-    "Search starts after two letters. Enter opens the results full screen, and they can be moved through and opened."
+    "Search looks up a name index instead of reading the whole library. Names show as you type. Enter opens the full results."
   ]
 }
