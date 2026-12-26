@@ -1,8 +1,8 @@
 {
-  "versionCode": 602,
-  "versionName": "1.473",
-  "file": "TeleVision-1.473.apk",
+  "versionCode": 603,
+  "versionName": "1.474",
+  "file": "TeleVision-1.474.apk",
   "notes": [
-    "Film picture, sound, captions, display, delay and sleep open a list so you can choose."
+    "Phone and tablet film lists have a Close button at the bottom. The box is unchanged."
   ]
 }
