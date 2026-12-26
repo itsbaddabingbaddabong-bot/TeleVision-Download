@@ -1,8 +1,8 @@
 {
-  "versionCode": 590,
-  "versionName": "1.461",
-  "file": "TeleVision-1.461.apk",
+  "versionCode": 594,
+  "versionName": "1.465",
+  "file": "TeleVision-1.465.apk",
   "notes": [
-    "Removed the square shadow behind From NAS drive on My downloads."
+    "Search still waits for Enter. Results fill the screen, and they can be moved through and opened."
   ]
 }
