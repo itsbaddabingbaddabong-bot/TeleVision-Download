@@ -1,8 +1,8 @@
 {
-  "versionCode": 587,
-  "versionName": "1.458",
-  "file": "TeleVision-1.458.apk",
+  "versionCode": 588,
+  "versionName": "1.459",
+  "file": "TeleVision-1.459.apk",
   "notes": [
-    "The playlist name now pins at the top one row sooner."
+    "Guide date sits level with the times and includes the real time. Time marks no longer repeat the day."
   ]
 }
