@@ -1,8 +1,8 @@
 {
-  "versionCode": 564,
-  "versionName": "1.435",
-  "file": "TeleVision-1.435.apk",
+  "versionCode": 565,
+  "versionName": "1.436",
+  "file": "TeleVision-1.436.apk",
   "notes": [
-    "1.435 from the project. Install over the one on the device. Do not uninstall."
+    "Phone only: smaller guide preview so the writing sits beside it."
   ]
 }
