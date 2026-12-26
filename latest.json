@@ -1,8 +1,8 @@
 {
-  "versionCode": 569,
-  "versionName": "1.440",
-  "file": "TeleVision-1.440.apk",
+  "versionCode": 570,
+  "versionName": "1.441",
+  "file": "TeleVision-1.441.apk",
   "notes": [
-    "Leaving a film returns to its title screen with Resume, not the category."
+    "Leaving a film opens the full title screen, not the title beside the category list."
   ]
 }
