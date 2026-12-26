@@ -1,8 +1,8 @@
 {
-  "versionCode": 584,
-  "versionName": "1.455",
-  "file": "TeleVision-1.455.apk",
+  "versionCode": 585,
+  "versionName": "1.456",
+  "file": "TeleVision-1.456.apk",
   "notes": [
-    "The Save button on the account page sits the same distance below the box above it."
+    "Update playlist shows the same spinning circle as Update all playlists. It also downloads that playlist's guide."
   ]
 }
