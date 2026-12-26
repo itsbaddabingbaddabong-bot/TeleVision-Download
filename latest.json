@@ -1,8 +1,8 @@
 {
-  "versionCode": 575,
-  "versionName": "1.446",
-  "file": "TeleVision-1.446.apk",
+  "versionCode": 576,
+  "versionName": "1.447",
+  "file": "TeleVision-1.447.apk",
   "notes": [
-    "Next, Done, and Back are back on the right of the Xtream and processed pages."
+    "The keyboard stays down while a playlist is processing. It opens only when the name is clicked, with the cursor at the end."
   ]
 }
