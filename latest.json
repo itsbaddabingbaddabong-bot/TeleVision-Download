@@ -1,8 +1,8 @@
 {
-  "versionCode": 565,
-  "versionName": "1.436",
-  "file": "TeleVision-1.436.apk",
+  "versionCode": 566,
+  "versionName": "1.437",
+  "file": "TeleVision-1.437.apk",
   "notes": [
-    "Phone only: smaller guide preview so the writing sits beside it."
+    "A stream that freezes on the box switches itself to the software decoder. The others stay on the chip."
   ]
 }
